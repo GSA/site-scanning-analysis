@@ -2,7 +2,7 @@ Agency,Bureau,Number of Websites,Number of Websites With Page Title,Number of We
 .gov Administration,Infrastructure Commission,1,1,1,1,100.0,100.0,100.0
 Administrative Office of the United States Courts,United States Court of Appeals for Veterans Claims,3,3,0,0,100.0,0.0,0.0
 Board of Governors of the Federal Reserve,Federal Financial Institutions Examination Council,1,1,0,0,100.0,0.0,0.0
-Board of Governors of the Federal Reserve,Federal Reserve Bank,3,3,0,0,100.0,0.0,0.0
+Board of Governors of the Federal Reserve,Federal Reserve Bank,4,4,1,0,100.0,25.0,0.0
 Corporation for National and Community Service,AmeriCorps,5,5,0,2,100.0,0.0,40.0
 Corporation for National and Community Service,AmeriCorps Office of Inspector General,1,1,0,1,100.0,0.0,100.0
 Council of the Inspectors General on Integrity and Efficiency,Council of the Inspectors General on Integrity and Efficiency,8,8,0,6,100.0,0.0,75.0
@@ -14,86 +14,87 @@ Department of Agriculture,Office of Chief Financial Officer,3,0,0,0,0.0,0.0,0.0
 Department of Agriculture,Office of Chief Information Officer,1,1,0,1,100.0,0.0,100.0
 Department of Agriculture,Office of Communications,1,1,1,1,100.0,100.0,100.0
 Department of Commerce,Bureau of Economic Analysis,3,3,1,0,100.0,33.33,0.0
-Department of Commerce,Bureau of Industry and Security,4,3,2,2,75.0,50.0,50.0
+Department of Commerce,Bureau of Industry and Security,4,2,1,2,50.0,25.0,50.0
 Department of Commerce,Bureau of the Census,32,32,16,14,100.0,50.0,43.75
-Department of Commerce,International Trade Administration,11,9,5,1,81.82,45.45,9.09
-Department of Commerce,National Institute of Standards and Technology,111,106,36,19,95.5,32.43,17.12
-Department of Commerce,National Oceanic and Atmospheric Administration,326,313,95,37,96.01,29.14,11.35
+Department of Commerce,Economic Development Administration,1,1,0,0,100.0,0.0,0.0
+Department of Commerce,International Trade Administration,13,11,7,1,84.62,53.85,7.69
+Department of Commerce,National Institute of Standards and Technology,112,107,36,17,95.54,32.14,15.18
+Department of Commerce,National Oceanic and Atmospheric Administration,332,319,97,38,96.08,29.22,11.45
 Department of Commerce,National Technical Information Service,5,5,1,0,100.0,20.0,0.0
-Department of Commerce,National Telecommunications and Information Administration,6,6,2,2,100.0,33.33,33.33
-Department of Commerce,U.S. Patent and Trademark Office,36,34,2,0,94.44,5.56,0.0
-Department of Defense,Air Force,186,183,28,1,98.39,15.05,0.54
-Department of Defense,Army,93,90,36,9,96.77,38.71,9.68
+Department of Commerce,National Telecommunications and Information Administration,7,7,2,3,100.0,28.57,42.86
+Department of Commerce,U.S. Patent and Trademark Office,38,36,2,0,94.74,5.26,0.0
+Department of Defense,Air Force,185,182,26,1,98.38,14.05,0.54
+Department of Defense,Army,96,93,34,9,96.88,35.42,9.38
 Department of Defense,Coast Guard,3,3,0,0,100.0,0.0,0.0
 Department of Defense,Defense Health Agency,2,2,1,1,100.0,50.0,50.0
 Department of Defense,National Guard,1,1,0,0,100.0,0.0,0.0
 Department of Defense,National Security Agency,5,4,2,1,80.0,40.0,20.0
-Department of Defense,Navy,46,39,3,2,84.78,6.52,4.35
-Department of Defense,Office of the Secretary of Defense,4,4,1,1,100.0,25.0,25.0
+Department of Defense,Navy,43,36,2,1,83.72,4.65,2.33
+Department of Defense,Office of the Secretary of Defense,3,3,2,1,100.0,66.67,33.33
 Department of Defense,Organization of the Joint Chiefs of Staff,1,1,0,0,100.0,0.0,0.0
 Department of Defense,Space Force,2,2,1,0,100.0,50.0,0.0
-Department of Education,Office of the Chief Information Officer,95,81,19,15,85.26,20.0,15.79
+Department of Education,Office of the Chief Information Officer,95,81,19,16,85.26,20.0,16.84
 Department of Energy,Ames National Laboratory,3,3,1,0,100.0,33.33,0.0
 Department of Energy,Argonne National Laboratory,22,19,8,0,86.36,36.36,0.0
 Department of Energy,Battelle Pacific Northwest National Laboratory,15,13,3,2,86.67,20.0,13.33
 Department of Energy,Bonneville Power Administration,7,7,0,0,100.0,0.0,0.0
-Department of Energy,Brookhaven National Laboratory,38,37,3,0,97.37,7.89,0.0
+Department of Energy,Brookhaven National Laboratory,40,39,3,0,97.5,7.5,0.0
 Department of Energy,Energy Information Administration,2,2,1,0,100.0,50.0,0.0
 Department of Energy,Fermi National Accelerator Laboratory,30,28,4,0,93.33,13.33,0.0
 Department of Energy,Hanford Mission Integration Solutions,10,8,2,0,80.0,20.0,0.0
 Department of Energy,Idaho National Laboratory,2,1,0,0,50.0,0.0,0.0
-Department of Energy,Lawrence Berkeley National Laboratory,330,314,62,0,95.15,18.79,0.0
-Department of Energy,Lawrence Livermore National Laboratory,178,175,132,125,98.31,74.16,70.22
-Department of Energy,Los Alamos National Laboratory,46,38,12,0,82.61,26.09,0.0
-Department of Energy,National Energy Research Scientific Computing Center,7,7,3,0,100.0,42.86,0.0
+Department of Energy,Lawrence Berkeley National Laboratory,336,320,63,0,95.24,18.75,0.0
+Department of Energy,Lawrence Livermore National Laboratory,176,173,129,123,98.3,73.3,69.89
+Department of Energy,Los Alamos National Laboratory,47,39,12,0,82.98,25.53,0.0
+Department of Energy,National Energy Research Scientific Computing Center,8,8,3,0,100.0,37.5,0.0
 Department of Energy,"National Nuclear Security Administration, National Security Technologies, LLC",1,1,0,0,100.0,0.0,0.0
 Department of Energy,National Renewable Energy Laboratory,35,34,19,1,97.14,54.29,2.86
 Department of Energy,Oak Ridge Associated Universities,6,6,1,1,100.0,16.67,16.67
-Department of Energy,Oak Ridge National Laboratory,190,187,45,6,98.42,23.68,3.16
+Department of Energy,Oak Ridge National Laboratory,191,188,45,7,98.43,23.56,3.66
 Department of Energy,Office of Scientific and Technical Information,4,4,4,1,100.0,100.0,25.0
-Department of Energy,Office of the Chief Information Officer,128,123,20,12,96.09,15.62,9.38
-Department of Energy,Pacific Northwest National Laboratory,63,59,13,7,93.65,20.63,11.11
+Department of Energy,Office of the Chief Information Officer,127,122,20,12,96.06,15.75,9.45
+Department of Energy,Pacific Northwest National Laboratory,59,55,12,7,93.22,20.34,11.86
 Department of Energy,Portsmouth/Paducah Project Office,1,1,0,0,100.0,0.0,0.0
 Department of Energy,Princeton Plasma Physics Lab,24,18,5,0,75.0,20.83,0.0
-Department of Energy,Sandia National Laboratories,50,50,35,0,100.0,70.0,0.0
+Department of Energy,Sandia National Laboratories,41,41,30,0,100.0,73.17,0.0
 Department of Energy,Savannah River National Lab,1,1,1,0,100.0,100.0,0.0
 Department of Energy,Savannah River Nuclear Solutions (SRNS),5,5,0,0,100.0,0.0,0.0
 Department of Energy,The National Isotope Development Center,1,1,0,1,100.0,0.0,100.0
 Department of Energy,Western Area Power Administration,1,1,0,1,100.0,0.0,100.0
-Department of Health and Human Services,Administration for Children and Families,20,20,7,7,100.0,35.0,35.0
-Department of Health and Human Services,Administration for Community Living,27,23,12,13,85.19,44.44,48.15
+Department of Health and Human Services,Administration for Children and Families,21,21,8,8,100.0,38.1,38.1
+Department of Health and Human Services,Administration for Community Living,28,24,13,14,85.71,46.43,50.0
 Department of Health and Human Services,Advanced Research Projects Agency for Health,2,2,1,2,100.0,50.0,100.0
-Department of Health and Human Services,Agency for Healthcare Research and Quality,24,20,6,0,83.33,25.0,0.0
+Department of Health and Human Services,Agency for Healthcare Research and Quality,25,21,6,0,84.0,24.0,0.0
 Department of Health and Human Services,"Assistant Secretary for Financial Resources, Office of the Secretary",11,10,7,9,90.91,63.64,81.82
 Department of Health and Human Services,"Assistant Secretary for Planning and Evaluation, Office of the Secretary",2,2,0,0,100.0,0.0,0.0
 Department of Health and Human Services,"Assistant Secretary for Preparedness and Response, Office of the Secretary",1,1,1,0,100.0,100.0,0.0
-Department of Health and Human Services,Centers for Disease Control and Prevention,89,83,48,5,93.26,53.93,5.62
-Department of Health and Human Services,Centers for Medicare and Medicaid Services,111,99,32,23,89.19,28.83,20.72
-Department of Health and Human Services,"Enterprise Information Technology, NIH",12,12,3,0,100.0,25.0,0.0
-Department of Health and Human Services,Food and Drug Administration,37,22,6,2,59.46,16.22,5.41
-Department of Health and Human Services,Health Resources and Services Administration,22,21,8,5,95.45,36.36,22.73
+Department of Health and Human Services,Centers for Disease Control and Prevention,90,85,48,7,94.44,53.33,7.78
+Department of Health and Human Services,Centers for Medicare and Medicaid Services,112,99,32,21,88.39,28.57,18.75
+Department of Health and Human Services,"Enterprise Information Technology, NIH",10,10,3,0,100.0,30.0,0.0
+Department of Health and Human Services,Food and Drug Administration,39,24,7,2,61.54,17.95,5.13
+Department of Health and Human Services,Health Resources and Services Administration,21,21,8,5,100.0,38.1,23.81
 Department of Health and Human Services,Indian Health Service,11,11,1,0,100.0,9.09,0.0
-Department of Health and Human Services,"National Cancer Institute, NIH",134,131,71,5,97.76,52.99,3.73
+Department of Health and Human Services,"National Cancer Institute, NIH",139,136,74,5,97.84,53.24,3.6
 Department of Health and Human Services,National Center for Advancing Translational Sciences,1,1,1,0,100.0,100.0,0.0
 Department of Health and Human Services,National Institute of Neurological Disorders and Stroke,1,0,0,0,0.0,0.0,0.0
 Department of Health and Human Services,"National Institute on Alcohol Abuse and Alcoholism, NIH",1,1,1,1,100.0,100.0,100.0
-Department of Health and Human Services,"National Institute on Drug Abuse, NIH",2,2,2,0,100.0,100.0,0.0
-Department of Health and Human Services,National Institutes of Health,486,464,102,85,95.47,20.99,17.49
-Department of Health and Human Services,"National Library of Medicine, NIH",14,14,6,2,100.0,42.86,14.29
+Department of Health and Human Services,"National Institute on Drug Abuse, NIH",3,3,3,1,100.0,100.0,33.33
+Department of Health and Human Services,National Institutes of Health,483,461,96,84,95.45,19.88,17.39
+Department of Health and Human Services,"National Library of Medicine, NIH",15,15,7,3,100.0,46.67,20.0
 Department of Health and Human Services,Office of Assistant Secretary of Public Affairs,1,1,1,0,100.0,100.0,0.0
 Department of Health and Human Services,"Office of Disease Prevention and Health Promotion, Office of the Secretary",2,2,1,1,100.0,50.0,50.0
 Department of Health and Human Services,"Office of Grants, Division of Workforce Development",1,1,0,0,100.0,0.0,0.0
 Department of Health and Human Services,"Office of Public Health and Science, Office on Women's Health",1,1,1,1,100.0,100.0,100.0
 Department of Health and Human Services,Office of the Assistant Secretary for Health,6,6,5,0,100.0,83.33,0.0
-Department of Health and Human Services,"Office of the National Coordinator, Office of the Secretary",24,23,4,2,95.83,16.67,8.33
-Department of Health and Human Services,Office of the Secretary of Health and Human Services,88,84,26,16,95.45,29.55,18.18
-Department of Health and Human Services,Program Support Center,11,8,1,0,72.73,9.09,0.0
-Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,13,13,2,0,100.0,15.38,0.0
-Department of Homeland Security,Citizenship and Immigration Services,11,11,7,5,100.0,63.64,45.45
+Department of Health and Human Services,"Office of the National Coordinator, Office of the Secretary",25,24,4,2,96.0,16.0,8.0
+Department of Health and Human Services,Office of the Secretary of Health and Human Services,86,82,24,16,95.35,27.91,18.6
+Department of Health and Human Services,Program Support Center,12,9,1,0,75.0,8.33,0.0
+Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,13,13,2,1,100.0,15.38,7.69
+Department of Homeland Security,Citizenship and Immigration Services,10,10,7,5,100.0,70.0,50.0
 Department of Homeland Security,Cybersecurity and Infrastructure Security Agency,4,4,3,4,100.0,75.0,100.0
-Department of Homeland Security,Federal Emergency Management Agency,29,29,6,6,100.0,20.69,20.69
+Department of Homeland Security,Federal Emergency Management Agency,32,31,6,6,96.88,18.75,18.75
 Department of Homeland Security,Federal Law Enforcement Training Center,6,6,2,2,100.0,33.33,33.33
-Department of Homeland Security,Management Directorate,66,61,17,16,92.42,25.76,24.24
+Department of Homeland Security,Management Directorate,62,57,18,14,91.94,29.03,22.58
 Department of Homeland Security,Science and Technology Directorate,1,1,0,1,100.0,0.0,100.0
 Department of Homeland Security,Transportation Security Administration,1,1,0,0,100.0,0.0,0.0
 Department of Homeland Security,U.S. Customs and Border Protection,18,18,2,0,100.0,11.11,0.0
@@ -105,34 +106,33 @@ Department of Housing and Urban Development,Government National Mortgage Associa
 Department of Justice,Asset Forfeiture Management Staff,2,2,1,0,100.0,50.0,0.0
 Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",8,8,1,0,100.0,12.5,0.0
 Department of Justice,Civil Rights Division,2,2,2,1,100.0,100.0,50.0
-Department of Justice,"Department of Justice, National Institute of Corrections",10,10,1,9,100.0,10.0,90.0
+Department of Justice,"Department of Justice, National Institute of Corrections",11,11,2,10,100.0,18.18,90.91
 Department of Justice,"Department of Justice, Office of e-Government",4,4,0,1,100.0,0.0,25.0
 Department of Justice,Drug Enforcement Administration,1,1,0,0,100.0,0.0,0.0
-Department of Justice,Federal Bureau of Investigation,15,14,0,1,93.33,0.0,6.67
-Department of Justice,Federal Bureau of Prisons,2,2,1,0,100.0,50.0,0.0
+Department of Justice,Federal Bureau of Investigation,15,13,0,1,86.67,0.0,6.67
+Department of Justice,Federal Bureau of Prisons,4,4,2,0,100.0,50.0,0.0
 Department of Justice,Institute for Intergovernmental Research,2,2,2,1,100.0,100.0,50.0
 Department of Justice,Internet Crime Complaint Center,5,5,0,5,100.0,0.0,100.0
 Department of Justice,National Security Division,2,2,0,0,100.0,0.0,0.0
-Department of Justice,Office of Justice Programs,158,157,15,15,99.37,9.49,9.49
-Department of Justice,Office of the Chief Information Officer,15,15,5,2,100.0,33.33,13.33
+Department of Justice,Office of Justice Programs,159,158,16,16,99.37,10.06,10.06
+Department of Justice,Office of the Chief Information Officer,13,13,5,1,100.0,38.46,7.69
 Department of Justice,RCFL,1,1,0,0,100.0,0.0,0.0
 Department of Justice,U.S Immigration and Customs Enforcement,1,1,1,0,100.0,100.0,0.0
-Department of Justice,"U.S. Department of Justice, BI, Domestic Security Alliance Council (DSAC)",1,1,1,0,100.0,100.0,0.0
 Department of Labor,Bureau of Labor Statistics,19,18,1,0,94.74,5.26,0.0
-Department of Labor,Employment and Training Administration,101,101,100,0,100.0,99.01,0.0
+Department of Labor,Employment and Training Administration,105,105,104,0,100.0,99.05,0.0
 Department of Labor,Office of the Assistant Secretary for Administration and Management,1,1,1,0,100.0,100.0,0.0
 Department of State,Bureau of East Asian and Pacific Affairs,2,2,0,0,100.0,0.0,0.0
-Department of State,Bureau of Global Public Affairs,245,243,210,193,99.18,85.71,78.78
+Department of State,Bureau of Global Public Affairs,249,247,212,195,99.2,85.14,78.31
 Department of State,Bureau of Information Resources Management,1,1,0,0,100.0,0.0,0.0
 Department of State,Bureau of Political and Military Affairs,1,0,0,1,0.0,0.0,100.0
 Department of State,Bureau of Western Hemisphere Affairs,3,3,0,1,100.0,0.0,33.33
 Department of Transportation,Bureau of Transportation Statistics,9,9,3,2,100.0,33.33,22.22
 Department of Transportation,Federal Aviation Administration,50,43,6,4,86.0,12.0,8.0
 Department of Transportation,National Highway Traffic Safety Administration,3,3,0,0,100.0,0.0,0.0
-Department of Transportation,U.S. Department of Transportation,1,1,0,1,100.0,0.0,100.0
+Department of Transportation,U.S. Department of Transportation,2,2,0,2,100.0,0.0,100.0
 Department of Veterans Affairs,Department of Veterans Affairs - PREVENTS,1,1,1,0,100.0,100.0,0.0
 Department of Veterans Affairs,Inspector General,1,1,1,0,100.0,100.0,0.0
-Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",126,118,86,18,93.65,68.25,14.29
+Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",125,117,87,16,93.6,69.6,12.8
 Department of Veterans Affairs,Veterans Experience Office,1,1,1,0,100.0,100.0,0.0
 Department of the Interior,Aviation Management Directorate,1,1,0,0,100.0,0.0,0.0
 Department of the Interior,Bureau of Indian Affairs,3,3,1,1,100.0,33.33,33.33
@@ -140,26 +140,26 @@ Department of the Interior,Bureau of Land Management,20,18,6,6,90.0,30.0,30.0
 Department of the Interior,Bureau of Reclamation,1,1,0,0,100.0,0.0,0.0
 Department of the Interior,Minerals Management Service,12,11,3,3,91.67,25.0,25.0
 Department of the Interior,National Indian Gaming Commission,2,2,1,0,100.0,50.0,0.0
-Department of the Interior,National Interagency Fire Center,9,8,1,3,88.89,11.11,33.33
-Department of the Interior,National Park Service,20,18,8,3,90.0,40.0,15.0
-Department of the Interior,National Wildfire Coordinating Group,4,4,0,0,100.0,0.0,0.0
-Department of the Interior,Office of Inspector General,4,2,1,1,50.0,25.0,25.0
+Department of the Interior,National Interagency Fire Center,9,8,1,4,88.89,11.11,44.44
+Department of the Interior,National Park Service,21,19,8,3,90.48,38.1,14.29
+Department of the Interior,National Wildfire Coordinating Group,3,3,0,0,100.0,0.0,0.0
+Department of the Interior,Office of Inspector General,3,1,1,1,33.33,33.33,33.33
 Department of the Interior,Office of Surface Mining Reclamation and Enforcement,7,7,0,4,100.0,0.0,57.14
 Department of the Interior,USGS-NWRC,1,1,0,0,100.0,0.0,0.0
-Department of the Interior,United States Fish and Wildlife Service,15,13,3,1,86.67,20.0,6.67
-Department of the Interior,United States Geological Survey,108,105,46,34,97.22,42.59,31.48
+Department of the Interior,United States Fish and Wildlife Service,16,14,3,0,87.5,18.75,0.0
+Department of the Interior,United States Geological Survey,107,105,44,33,98.13,41.12,30.84
 Department of the Treasury,Alcohol and Tobacco Tax and Trade Bureau,4,4,2,1,100.0,50.0,25.0
 Department of the Treasury,Bureau of Engraving and Printing,1,1,0,1,100.0,0.0,100.0
-Department of the Treasury,Bureau of the Fiscal Service,27,25,1,3,92.59,3.7,11.11
+Department of the Treasury,Bureau of the Fiscal Service,28,26,1,3,92.86,3.57,10.71
 Department of the Treasury,CDFI,2,2,2,1,100.0,100.0,50.0
 Department of the Treasury,Citizens Coinage Advisory Committee (Mint),1,1,1,1,100.0,100.0,100.0
-Department of the Treasury,Department of the Treasury - DO,16,16,7,8,100.0,43.75,50.0
-Department of the Treasury,Department of the Treasury - OCIO,27,27,6,9,100.0,22.22,33.33
+Department of the Treasury,Department of the Treasury - DO,18,18,7,9,100.0,38.89,50.0
+Department of the Treasury,Department of the Treasury - OCIO,26,26,5,9,100.0,19.23,34.62
 Department of the Treasury,Departmental Offices,2,2,2,1,100.0,100.0,50.0
 Department of the Treasury,Financial Crimes Enforcement Network,2,2,1,2,100.0,50.0,100.0
 Department of the Treasury,Internal Revenue Service,18,18,14,1,100.0,77.78,5.56
 Department of the Treasury,Office of Financial Research (OFR),1,1,1,0,100.0,100.0,0.0
-Department of the Treasury,Office of the Comptroller of the Currency,12,12,6,0,100.0,50.0,0.0
+Department of the Treasury,Office of the Comptroller of the Currency,13,13,6,0,100.0,46.15,0.0
 Department of the Treasury,Treasury Inspector General for Tax Administration,1,1,0,1,100.0,0.0,100.0
 Department of the Treasury,United States Mint,2,1,0,1,50.0,0.0,50.0
 Executive Office of the President,Department of Government Efficiency,4,4,4,3,100.0,100.0,75.0
@@ -170,16 +170,16 @@ Executive Office of the President,Office of the United States Trade Representati
 Executive Office of the President,White House Office,4,4,3,0,100.0,75.0,0.0
 General Services Administration,400 Years of African American History Commission,1,0,0,0,0.0,0.0,0.0
 General Services Administration,Civilian Board of Contract Appeals,1,1,0,1,100.0,0.0,100.0
-General Services Administration,Federal Acquisition Service,56,56,35,35,100.0,62.5,62.5
+General Services Administration,Federal Acquisition Service,56,56,34,34,100.0,60.71,60.71
 General Services Administration,"GSA, CIO.GOV",4,4,1,3,100.0,25.0,75.0
-General Services Administration,Office of GSA IT,92,92,26,45,100.0,28.26,48.91
+General Services Administration,Office of GSA IT,94,94,27,47,100.0,28.72,50.0
 General Services Administration,Office of Governmentwide Policy,2,2,1,2,100.0,50.0,100.0
 General Services Administration,Office of Inspector General,2,2,1,0,100.0,50.0,0.0
 Medicare Payment Advisory Commission,Medicare Payment Advisory Commission,1,1,0,0,100.0,0.0,0.0
 National Aeronautics and Space Administration,Langley Research Center,1,1,0,0,100.0,0.0,0.0
 National Aeronautics and Space Administration,NASA Earth Science Division,1,1,1,1,100.0,100.0,100.0
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,668,645,289,11,96.56,43.26,1.65
-National Aeronautics and Space Administration,NASA Science Data Systems Branch,11,11,2,0,100.0,18.18,0.0
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,672,650,296,10,96.73,44.05,1.49
+National Aeronautics and Space Administration,NASA Science Data Systems Branch,10,10,2,0,100.0,20.0,0.0
 National Endowment for the Arts,Office of Information and Technology Management,4,4,2,1,100.0,50.0,25.0
 National Endowment for the Humanities,Office of Information Resources Management,7,6,1,0,85.71,14.29,0.0
 Office of Congressional Workplace Rights,Office of Congressional Workplace Rights,2,2,0,0,100.0,0.0,0.0
@@ -194,9 +194,10 @@ U.S. Nuclear Waste Technical Review Board,Nuclear Waste Technical Review Board,1
 U.S.-China Economic and Security Review Commission,U.S.-China Economic and Security Review Commission,1,1,1,0,100.0,100.0,0.0
 United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,4,4,0,2,100.0,0.0,50.0
 United States Agency for Global Media,VOA,3,3,3,0,100.0,100.0,0.0
+United States House of Representatives,Commission on Security and Cooperation in Europe,1,1,1,0,100.0,100.0,0.0
 United States House of Representatives,Congressional-Executive Commission on China,1,1,0,0,100.0,0.0,0.0
 United States House of Representatives,Democratic Whip's Office,1,1,0,0,100.0,0.0,0.0
 United States House of Representatives,House Democratic Caucus,1,1,0,0,100.0,0.0,0.0
 United States House of Representatives,House Republican Conference,1,1,0,0,100.0,0.0,0.0
-United States House of Representatives,House of Representatives,434,433,82,0,99.77,18.89,0.0
+United States House of Representatives,House of Representatives,443,442,88,0,99.77,19.86,0.0
 United States House of Representatives,Office of the House Republican Leader,1,1,0,0,100.0,0.0,0.0
