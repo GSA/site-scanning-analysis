@@ -1,16 +1,16 @@
 question,answer
-How many urls did we scan?,11204
-How many agency owners are represented?,134
-How many bureau owners are represented?,225
-How many domains did we scan?,921
-How many final urls are represented?,9939
+How many urls did we scan?,11156
+How many agency owners are represented?,133
+How many bureau owners are represented?,223
+How many domains did we scan?,910
+How many final urls are represented?,9913
 How many final domains are represented?,737
-How many urls are from the executive branch?,10451
-How many urls are from the legislative branch?,613
-How many urls are from the judicial branch?,137
+How many urls are from the executive branch?,10399
+How many urls are from the legislative branch?,619
+How many urls are from the judicial branch?,135
 How many columns are in the snapshot?,105
-How many cells are populated in the snapshot?,835333
-How many home scans completed?,11204
+How many cells are populated in the snapshot?,831899
+How many home scans completed?,11156
 How many home scans failed?,0
 How many home scans failed because of a refused connection?,0
 How many home scans failed because of a reset connection?,0
@@ -29,64 +29,64 @@ How many home scans failed because of invalid response?,0
 How many home scans failed because of ssl protocol error?,0
 How many home scans failed because of ssl version cipher mismatch?,0
 How many home scans failed because of too many redirects?,0
-How many final urls are html files?,11160
+How many final urls are html files?,11111
 How many final urls are text files?,11
 How many final urls are json files?,0
 How many final urls are xml files?,0
-How many final urls are another filetype?,33
-How many urls return a 2xx server code?,11204
+How many final urls are another filetype?,34
+How many urls return a 2xx server code?,11156
 How many urls return a 3xx server code?,0
 How many urls return a 4xx server code?,0
 How many urls return a 5xx server code?,0
-How many urls pass the 404 test?,6594
-How many urls fail the 404 test?,4610
-How many not found scans completed?,11204
+How many urls pass the 404 test?,6543
+How many urls fail the 404 test?,4613
+How many not found scans completed?,11156
 How many not found scans failed?,0
-How many robots.txt scans completed?,11052
-How many robots.txt scans failed?,152
-How many sitemap.xml scans completed?,10746
-How many sitemap.xml scans failed?,458
-How many DNS scans completed?,11204
+How many robots.txt scans completed?,11018
+How many robots.txt scans failed?,138
+How many sitemap.xml scans completed?,10737
+How many sitemap.xml scans failed?,419
+How many DNS scans completed?,11156
 How many DNS scans failed?,0
-How many urls have a uswds count below 50?,8336
-How many urls have a uswds count 51-100?,1252
-How many urls have a uswds count 101-150?,517
-How many urls have a uswds count 151+?,1067
-How many urls have dap detected?,5431
-How many urls don't have dap detected?,5772
+How many urls have a uswds count below 50?,8304
+How many urls have a uswds count 51-100?,1235
+How many urls have a uswds count 101-150?,521
+How many urls have a uswds count 151+?,1061
+How many urls have dap detected?,5382
+How many urls don't have dap detected?,5773
 How many urls weren't scanned for DAP (failed scans)?,1
-How many urls have an og_title?,3542
-How many urls have an og_description?,2428
-How many urls have an og_title but don't have an og_description?,1137
-How many urls have an og_description but don't have an og_title?,23
-How many urls have an og_article_published?,342
-How many urls have an og_article_modified?,743
-How many urls have a main_element_present?,5337
-How many urls don't have main_element_present_final_url?,5846
-How many urls have a robots.txt detected?,5108
-How many urls return a 2xx server code for their robots.txt?,7238
+How many urls have an og_title?,3512
+How many urls have an og_description?,2394
+How many urls have an og_title but don't have an og_description?,1139
+How many urls have an og_description but don't have an og_title?,21
+How many urls have an og_article_published?,328
+How many urls have an og_article_modified?,722
+How many urls have a main_element_present?,5332
+How many urls don't have main_element_present_final_url?,5803
+How many urls have a robots.txt detected?,5104
+How many urls return a 2xx server code for their robots.txt?,7244
 How many urls return a 3xx server code for their robots.txt?,0
-How many urls return a 4xx server code for their robots.txt?,3536
-How many urls return a 5xx server code for their robots.txt?,275
-How many urls' robots.txt are text files?,4719
-How many urls' robots.txt are another file type?,6485
-How many urls' robots.txt file size were detected?,5271
-How many urls' robots.txt have a crawl_delay?,777
-How many urls' robots.txt link to sitemaps?,1704
-How many urls have a sitemap.xml detected?,2579
-How many urls return a 2xx server code for their sitemap.xml?,5219
+How many urls return a 4xx server code for their robots.txt?,3493
+How many urls return a 5xx server code for their robots.txt?,277
+How many urls' robots.txt are text files?,4713
+How many urls' robots.txt are another file type?,6443
+How many urls' robots.txt file size were detected?,5272
+How many urls' robots.txt have a crawl_delay?,774
+How many urls' robots.txt link to sitemaps?,1696
+How many urls have a sitemap.xml detected?,2575
+How many urls return a 2xx server code for their sitemap.xml?,5229
 How many urls return a 3xx server code for their sitemap.xml?,1
-How many urls return a 4xx server code for their sitemap.xml?,5234
-How many urls return a 5xx server code for their sitemap.xml?,290
-How many urls' sitemap.xml file size were detected?,2713
-How many urls' sitemap.xml are xml files?,2119
-How many urls' sitemap.xml are another file type?,2119
-How many urls' sitemap.xml have an item count?,2713
-How many urls' sitemap.xml have a pdf count?,2713
-How many urls have an AAAA record (a.k.a. are likely IPv6 compliant)?,8504
-How many urls do not have an AAAA record (a.k.a. are likely not IPv6 compliant)?,2700
-How many urls have third party services?,9148
-How many urls have 1-5 third party services?,4513
-How many urls have 6-10 third party services?,3409
-How many urls have 11-20 third party services?,1031
-How many urls have over 20 third party services?,210
+How many urls return a 4xx server code for their sitemap.xml?,5208
+How many urls return a 5xx server code for their sitemap.xml?,294
+How many urls' sitemap.xml file size were detected?,2714
+How many urls' sitemap.xml are xml files?,2103
+How many urls' sitemap.xml are another file type?,2103
+How many urls' sitemap.xml have an item count?,2714
+How many urls' sitemap.xml have a pdf count?,2714
+How many urls have an AAAA record (a.k.a. are likely IPv6 compliant)?,8485
+How many urls do not have an AAAA record (a.k.a. are likely not IPv6 compliant)?,2671
+How many urls have third party services?,9120
+How many urls have 1-5 third party services?,4494
+How many urls have 6-10 third party services?,3405
+How many urls have 11-20 third party services?,1013
+How many urls have over 20 third party services?,221
