@@ -6,6 +6,7 @@ aal.mil,aal.mil,Department of Defense,,5336.0,8145.0,,,,,TRUE,TRUE,,,,,,TRUE
 vertex.aal.mil,aal.mil,Department of Defense,,504.0,633.0,,,,,TRUE,TRUE,,azurewebsites.us,,,,
 abilityone.gov,abilityone.gov,United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,,,,,,,,TRUE,TRUE,,,,,
 plims.abilityone.gov,abilityone.gov,United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,,,,,,,,TRUE,,,,,"[""\""password\""""]",TRUE
+plimsvote.abilityone.gov,abilityone.gov,United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,,,,,,,,TRUE,,,,login.microsoftonline.com,"["">Sign In<""]",
 wwiiregistry.abmc.gov,abmc.gov,American Battle Monuments Commission,,16287.0,40899.0,,,,,TRUE,TRUE,TRUE,,WordPress,,,
 beta.access-board.gov,access-board.gov,Access Board,,636.0,2624.0,TRUE,TRUE,,,TRUE,TRUE,TRUE,cloud.gov,cloud.gov Pages,,,TRUE
 ictbaseline.access-board.gov,access-board.gov,Access Board,,1640.0,5411.0,TRUE,TRUE,,,TRUE,TRUE,TRUE,cloud.gov,cloud.gov Pages,,,TRUE
@@ -102,8 +103,10 @@ archive-share.america.gov,america.gov,Department of State,Bureau of Global Publi
 courses.america.gov,america.gov,Department of State,Bureau of Global Public Affairs,,,,,,,,TRUE,,cloudfront.net,,,,
 e.america.gov,america.gov,Department of State,Bureau of Global Public Affairs,,,,,,,,TRUE,,amazonaws.com,,,,
 share.america.gov,america.gov,Department of State,Bureau of Global Public Affairs,73673.0,83517.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
+data.americorps.gov,americorps.gov,Corporation for National and Community Service,AmeriCorps,3466.0,10033.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,,,"[""\""password\"""","">Sign In<""]",TRUE
 my.americorps.gov,americorps.gov,Corporation for National and Community Service,AmeriCorps,163934.0,1104471.0,,,,,TRUE,TRUE,,azurefd.us,,,"[""\""password\"""",""Forgot your Password?"",""type=\""password\""""]",
 promote.americorps.gov,americorps.gov,Corporation for National and Community Service,AmeriCorps,,,,,,,,TRUE,TRUE,,Drupal,,"[""Create Account""]",
+questions.americorps.gov,americorps.gov,Corporation for National and Community Service,AmeriCorps,11.0,8.0,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
 unity.americorps.gov,americorps.gov,Corporation for National and Community Service,AmeriCorps,74677.0,143743.0,,,,,TRUE,TRUE,TRUE,azurefd.net,Drupal,,,
 americorpsoig.gov,americorpsoig.gov,Corporation for National and Community Service,AmeriCorps Office of Inspector General,,,,,,,,TRUE,TRUE,,Drupal,,,TRUE
 al-iproxy.ameslab.gov,ameslab.gov,Department of Energy,Ames National Laboratory,,,,,,,,,,,,,,
@@ -206,6 +209,7 @@ api.army.mil,army.mil,Department of Defense,Army,,,,,,,,,,edgekey.net,,,,
 arl.devcom.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,WordPress,,"[""\""password\"""",""type=\""password\""""]",TRUE
 armycemeteries.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,DNN,,,
 armypubs.army.mil,army.mil,Department of Defense,Army,1013524.0,2628685.0,,,,,TRUE,TRUE,TRUE,,,,,TRUE
+armyrotc.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,WordPress,,,TRUE
 armysbir.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,WordPress,,"[""\""password\"""",""type=\""password\""""]",TRUE
 asu.army.mil,army.mil,Department of Defense,Army,,,,,,True,,TRUE,,,,,,TRUE
 atec.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,WordPress,,"[""\""password\"""",""type=\""password\""""]",TRUE
@@ -235,7 +239,6 @@ home.army.mil,army.mil,Department of Defense,Army,1112872.0,1763317.0,,,,True,TR
 icamportal.us.army.mil,army.mil,Department of Defense,Army,,,,,,,,,,akamaitechnologies.com,,,,
 iperms.hrc.army.mil,army.mil,Department of Defense,Army,,,,,,,,,,,,,,
 irav.safety.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,,,,
-iwrlibrary.sec.usace.army.mil,army.mil,Department of Defense,Army,1845.0,4135.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
 jalbtcx.usace.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,,,,
 jecop.usace.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,,,,
 jrat.safety.army.mil,army.mil,Department of Defense,Army,,,,,,,,,,,,,,
@@ -253,7 +256,6 @@ permits.ops.usace.army.mil,army.mil,Department of Defense,Army,5952.0,7345.0,,,,
 pia.army.mil,army.mil,Department of Defense,Army,168.0,232.0,,,,,TRUE,TRUE,TRUE,,,,,
 pit.army.mil,army.mil,Department of Defense,Army,,,,,,,,TRUE,,,WordPress,,"[""\""password\"""",""type=\""password\""""]",TRUE
 portal.chra.army.mil,army.mil,Department of Defense,Army,,,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
-publibrary.sec.usace.army.mil,army.mil,Department of Defense,Army,2622.0,11469.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
 regulatory.ops.usace.army.mil,army.mil,Department of Defense,Army,3055.0,3179.0,,,,,,,,amazonaws.com,,,,
 resreg.spl.usace.army.mil,army.mil,Department of Defense,Army,,,,,,,,,,,,,,
 ria-jmtc.army.mil,army.mil,Department of Defense,Army,,,,,,,TRUE,TRUE,,,,,,TRUE
@@ -372,6 +374,7 @@ asc.gov,asc.gov,Appraisal Subcommittee of the Federal Financial Institutions Exa
 refermyappraisalcomplaint.asc.gov,asc.gov,Appraisal Subcommittee of the Federal Financial Institutions Examination Council,,778.0,4624.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 asianpacificheritage.gov,asianpacificheritage.gov,Library of Congress,,,,,,,,,TRUE,,,,,,
 eforms.atf.gov,atf.gov,Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",,,,,,,,,,,,,,
+etrace.atf.gov,atf.gov,Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",,,,,,,,TRUE,,,,,,
 felezcheck.atf.gov,atf.gov,Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",,,,,,,,,,,,,,TRUE
 fflezcheck.atf.gov,atf.gov,Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",,,,,,,,,,,,,,TRUE
 ness.atf.gov,atf.gov,Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",,,,,,,,TRUE,,,,,,
@@ -480,7 +483,8 @@ r3mx.bop.gov,bop.gov,Department of Justice,Federal Bureau of Prisons,,,,,,,,,,,,
 access1.bpa.gov,bpa.gov,Department of Energy,Bonneville Power Administration,,,,,,,,,,,,,,
 bpa.gov,bpa.gov,Department of Energy,Bonneville Power Administration,45396.0,101415.0,,,,,TRUE,TRUE,,,,,,TRUE
 mypc.bpa.gov,bpa.gov,Department of Energy,Bonneville Power Administration,,,,,,,,,,,,,,TRUE
-sftesting.bpa.gov,bpa.gov,Department of Energy,Bonneville Power Administration,,,,,,,,,,,,,,TRUE
+mypcpiv.bpa.gov,bpa.gov,Department of Energy,Bonneville Power Administration,,,,,,,,,,,,,,TRUE
+storefront.bpa.gov,bpa.gov,Department of Energy,Bonneville Power Administration,,,,,,,,,,,,,,TRUE
 storefrontpiv.bpa.gov,bpa.gov,Department of Energy,Bonneville Power Administration,,,,,,,,,,,,,,TRUE
 bsee.gov,bsee.gov,Department of the Interior,Minerals Management Service,57259.0,223548.0,,,,,TRUE,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 data.bsee.gov,bsee.gov,Department of the Interior,Minerals Management Service,,,,,,,,TRUE,TRUE,,,,,TRUE
@@ -507,7 +511,7 @@ bioinformatics.ccr.cancer.gov,cancer.gov,Department of Health and Human Services
 brd.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",4083.0,5512.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,,,,
 cadsr.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,TRUE,,amazonaws.com,,,,
 cancercenters.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",6494.0,10684.0,,,,,TRUE,TRUE,,amazonaws.com,Drupal,,,TRUE
-cancercontrol.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",30150.0,41366.0,,,,,TRUE,TRUE,,amazonaws.com,Drupal,,,TRUE
+cancercontrol.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",30150.0,41366.0,,,,,,TRUE,,amazonaws.com,Drupal,,,TRUE
 cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",3275731.0,4203641.0,,,,,TRUE,TRUE,,,Drupal,,,TRUE
 cancertrialsfinder.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",120.0,136.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
 cbioportal.ccdi.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",626.0,2518.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
@@ -541,7 +545,7 @@ docs.gdc.cancer.gov,cancer.gov,Department of Health and Human Services,"National
 downloadgwas.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",48.0,69.0,,,,,TRUE,TRUE,,,,,,
 downloadgwas.ha2.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",16.0,32.0,,,,,TRUE,TRUE,,,,,,
 drpseq.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,TRUE,,,,,,
-ebccp.cancercontrol.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",7170.0,15041.0,,,,True,,TRUE,,,,,,TRUE
+ebccp.cancercontrol.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",7170.0,15041.0,,,,True,TRUE,TRUE,,,,,,TRUE
 edrn.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,TRUE,,amazonaws.com,,,,TRUE
 emblem.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",436.0,542.0,,,,,TRUE,TRUE,,,,,,TRUE
 epidataplatforms.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,TRUE,,,,,,
@@ -555,6 +559,7 @@ fundedresearch.cancer.gov,cancer.gov,Department of Health and Human Services,"Na
 gbnci.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,,,,,,,
 gdc.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",22633.0,30661.0,,,,,TRUE,TRUE,,amazonaws.com,Drupal,,,TRUE
 gdc-mvs.evs.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,,,amazonaws.com,,,,
+general.datacommons.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",1626.0,1909.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
 genomics.ccr.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",530.0,603.0,,,,,TRUE,TRUE,,,WordPress,,,TRUE
 gis.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",3279.0,5899.0,,,,,TRUE,TRUE,,,,,,TRUE
 globalcxca.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",135.0,188.0,,,,,TRUE,TRUE,,cloudfront.net,,,,TRUE
@@ -596,10 +601,10 @@ nctnbanks.cancer.gov,cancer.gov,Department of Health and Human Services,"Nationa
 oams.proteomics.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",31.0,34.0,,,,,TRUE,TRUE,,,,,,TRUE
 ostr.ccr.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",3719.0,4600.0,,,,,TRUE,TRUE,,,WordPress,,,TRUE
 pcl-proteomics.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",54.0,62.0,,,,,TRUE,TRUE,,,,,,TRUE
+pdc.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",6453.0,13813.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
 pdc-docs.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",647.0,916.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
 pediatrics.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,,,,,,,
 populationsciences.datacommons.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",266.0,285.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
-portal.gdc.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",91256.0,262077.0,,,,,TRUE,TRUE,,,,,,
 portal.imaging.datacommons.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",10488.0,16621.0,,,,,TRUE,TRUE,,,,,,
 portals.dceg.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,,,,,,,
 ppb.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",219.0,314.0,,,,,TRUE,TRUE,,,,,,TRUE
@@ -617,7 +622,6 @@ resources.cisnet.cancer.gov,cancer.gov,Department of Health and Human Services,"
 rid.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",781.0,1159.0,,,,,TRUE,TRUE,,,,,,
 rnajunction.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",391.0,400.0,,,,,TRUE,TRUE,,,,,,
 rnastructure.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",17119.0,17821.0,,,,,TRUE,TRUE,,,,,,
-rtips.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",2.0,3.0,,,,,,TRUE,,,,,,TRUE
 sae.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",1554.0,2357.0,,,,,TRUE,TRUE,,,,,,TRUE
 samples.moonshotbiobank.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",240.0,368.0,,,TRUE,,TRUE,TRUE,,,,login.gov,,
 sbir.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",4841.0,6633.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,,TRUE
@@ -626,7 +630,6 @@ scatlaslc.ccr.cancer.gov,cancer.gov,Department of Health and Human Services,"Nat
 seer.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",1045111.0,1695029.0,,,,,TRUE,TRUE,,,,,,TRUE
 seerdataaccess.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,TRUE,,,,,"[""\""password\"""",""type=\""password\""""]",
 service.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",,,,,,,,TRUE,,,,,"[""\""password\"""",""type=\""password\""""]",
-shared.semantics.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",140.0,192.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 sip.evs.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",139.0,224.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 specimens.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",12874.0,13490.0,,,,,TRUE,TRUE,,,,,,
 spitr.ccr.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",610.0,626.0,,,,,TRUE,TRUE,,,WordPress,,,
@@ -637,7 +640,7 @@ survivalstatstools.cancer.gov,cancer.gov,Department of Health and Human Services
 techtransfer.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",16147.0,19571.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,,TRUE
 techtransfer-prod-acsf.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",208.0,397.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,,TRUE
 tp53.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",9044.0,24823.0,,,,,TRUE,TRUE,,,,,,
-trainatnci.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",4805.0,9238.0,,,,,TRUE,TRUE,,,,,,TRUE
+trainatnci.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",4805.0,9238.0,,,,,,TRUE,,,,,,TRUE
 training.seer.cancer.gov,cancer.gov,Department of Health and Human Services,"National Cancer Institute, NIH",181977.0,317845.0,,,,,TRUE,TRUE,,,,,,TRUE
 155th.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 accs.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
@@ -706,7 +709,6 @@ ilwg.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 inwg.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 jackschweiker.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 jfa.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
-jfa.ilwg.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,,,,WordPress,,"[""\""password\"""",""type=\""password\""""]",
 jimmystewart.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 kauai.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 kona.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
@@ -776,6 +778,7 @@ pineland.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 polaris.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 prwg.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 public.mewg.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,TRUE
+raleigh-wake.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 renton.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 riwg.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
 rmr.cap.gov,cap.gov,Department of Defense,Air Force,,,,,,,,TRUE,,,,,,
@@ -818,15 +821,18 @@ uscourts.cavc.gov,cavc.gov,Administrative Office of the United States Courts,Uni
 cbca.gov,cbca.gov,General Services Administration,Civilian Board of Contract Appeals,2112.0,2468.0,,,,,,TRUE,TRUE,,,,,TRUE
 ace-accounts.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,28203.0,34704.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 ace-accounts-d6.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,146.0,242.0,,,,,TRUE,TRUE,,edgekey.net,,,,
-ace-accounts-sat.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,114.0,147.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 ace.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,,,,,,,TRUE,TRUE,,edgekey.net,,,,
 ace-d3.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,,,,,,,TRUE,TRUE,,edgekey.net,,,,
 ace-d6.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,,,,,,,TRUE,TRUE,,edgekey.net,,,,
 awt.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,19276.0,38553.0,,,,,TRUE,TRUE,,,,,,
 bwt.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,542651.0,1119127.0,,,,,TRUE,TRUE,,,,,,
 careers.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,1709938.0,2569592.0,,,,,TRUE,TRUE,,edgekey.net,,,,
+cbpcomplaints.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,33203.0,39094.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,3122411.0,5311293.0,,,,,TRUE,TRUE,TRUE,akamaitechnologies.com,Drupal,,,TRUE
+cbpworkforce.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,1045.0,1551.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 eallegations.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,2670.0,10960.0,,,,,TRUE,TRUE,,edgekey.net,,,,
+erulings.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,3764.0,3996.0,,,,,TRUE,TRUE,,edgekey.net,,,,
+help.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,507514.0,702569.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 helpspanish.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,16534.0,17596.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 iprr.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,93800.0,276164.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 iprs.cbp.gov,cbp.gov,Department of Homeland Security,U.S. Customs and Border Protection,86091.0,248414.0,,,,,TRUE,TRUE,,edgekey.net,,,,
@@ -852,8 +858,8 @@ diabetespath2prevention.cdc.gov,cdc.gov,Department of Health and Human Services,
 dprp.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,1434.0,1945.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 dprpdataportal.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,2275.0,16012.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 dsmes-portal.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,26.0,63.0,,,,,TRUE,TRUE,,edgekey.net,,,,
+dsmes-program-locator.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,1057.0,1163.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 dvppartnersportal.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,,,,,,,,TRUE,,edgekey.net,,,,
-ephtracking.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,5714.0,11471.0,,,,True,TRUE,TRUE,,,,,,TRUE
 ephtracking.glb.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,101.0,5719.0,,,,True,TRUE,TRUE,,,,,,TRUE
 finddoxypep.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,1904.0,3718.0,,,,,TRUE,TRUE,TRUE,edgekey.net,,,,TRUE
 fundingprofiles.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,,,,,,True,TRUE,TRUE,,azurefd.net,,,,TRUE
@@ -868,7 +874,6 @@ mets.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease
 microbenet.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,,,,,,,,TRUE,,edgekey.net,,,,
 mvpiccs-viz.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,115.0,2363.0,,,,,TRUE,TRUE,,,,,,
 mvpiccs-viz.glb.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,20.0,554.0,,,,,TRUE,TRUE,,,,,,
-nationaldppcsc.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,12049.0,18302.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 nccd.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,7304.0,26284.0,,,,,,,,,,,,
 ndc.services.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,35746.0,66890.0,,,,True,TRUE,TRUE,,edgekey.net,WordPress,,,TRUE
 ndpp-ops-center.cdc.gov,cdc.gov,Department of Health and Human Services,Centers for Disease Control and Prevention,146.0,334.0,,,,,TRUE,TRUE,,edgekey.net,,,,
@@ -953,7 +958,6 @@ cftc.gov,cftc.gov,Commodity Futures Trading Commission,,569457.0,932509.0,,,,,TR
 portal.cftc.gov,cftc.gov,Commodity Futures Trading Commission,,,,,,,,,TRUE,,amazonaws.com,,,,
 remotesb.cftc.gov,cftc.gov,Commodity Futures Trading Commission,,,,,,,,,,,,,,,
 sirt.cftc.gov,cftc.gov,Commodity Futures Trading Commission,,3390.0,9692.0,,,,,TRUE,TRUE,,,Drupal,,,TRUE
-challenge.gov,challenge.gov,General Services Administration,Federal Acquisition Service,4104.0,4410.0,,TRUE,,,TRUE,TRUE,TRUE,,cloud.gov Pages,,,
 childstats.gov,childstats.gov,Department of Education,Office of the Chief Information Officer,4011.0,7419.0,,,,,TRUE,TRUE,,,,,,TRUE
 cwlibrary.childwelfare.gov,childwelfare.gov,Department of Health and Human Services,Administration for Children and Families,20778.0,33859.0,,,,,TRUE,TRUE,,,,,,TRUE
 learn.childwelfare.gov,childwelfare.gov,Department of Health and Human Services,Administration for Children and Families,,,,,,,,TRUE,TRUE,amazonaws.com,,,"[""\""userid\""""]",TRUE
@@ -989,7 +993,6 @@ atf-eregs.app.cloud.gov,cloud.gov,General Services Administration,Federal Acquis
 cloud.gov,cloud.gov,General Services Administration,Federal Acquisition Service,4559.0,6965.0,,TRUE,,True,TRUE,TRUE,,cloudfront.net,cloud.gov Pages,,,TRUE
 cobra.app.cloud.gov,cloud.gov,General Services Administration,Federal Acquisition Service,69.0,179.0,,,,True,TRUE,TRUE,,amazonaws.com,,,,TRUE
 digital-gov-static-prod.app.cloud.gov,cloud.gov,General Services Administration,Federal Acquisition Service,615.0,654.0,,,,True,TRUE,TRUE,TRUE,amazonaws.com,Drupal,,,TRUE
-doi-extractives-data.app.cloud.gov,cloud.gov,General Services Administration,Federal Acquisition Service,526.0,5477.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
 fac-preview.app.cloud.gov,cloud.gov,General Services Administration,Federal Acquisition Service,100.0,217.0,,,TRUE,True,TRUE,TRUE,TRUE,amazonaws.com,,login.gov,"[""\""password\"""","">Sign In<""]",TRUE
 fac-prod.app.cloud.gov,cloud.gov,General Services Administration,Federal Acquisition Service,66.0,261.0,,,TRUE,True,TRUE,TRUE,TRUE,amazonaws.com,,login.gov,"[""\""password\"""","">Sign In<""]",TRUE
 login.fr.cloud.gov,cloud.gov,General Services Administration,Federal Acquisition Service,1.0,1.0,,,,,,TRUE,,amazonaws.com,,,,
@@ -1026,6 +1029,7 @@ design.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medic
 developer.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,52896.0,52626.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 dpc.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,446.0,4374.0,,,,,TRUE,TRUE,TRUE,cloudfront.net,,,,
 elmo.portal.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,351.0,1765.0,,,,,TRUE,TRUE,,edgekey.net,,,,TRUE
+elmo.portaldev.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,TRUE,TRUE,,akamaitechnologies.com,,,,TRUE
 elmo.portallab.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,39.0,52.0,,,,,TRUE,TRUE,,edgekey.net,,,,TRUE
 elmo.portalval.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,160.0,1160.0,,,,,TRUE,TRUE,,akamaitechnologies.com,,,,TRUE
 emeasuretool.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,TRUE,TRUE,cloudfront.net,Drupal,,,
@@ -1041,8 +1045,8 @@ idm.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare
 impl.harp.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,16177.0,27748.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 impl.idp.idm.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,TRUE,,amazonaws.com,,,"[""\""password\"""",""\""userid\"""",""showpassword"",""type=\""password\""""]",
 impl-qualitynet.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,TRUE,,amazonaws.com,,,,TRUE
+impl.webpricer.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,378.0,5532.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
 impl.webpricer.mps.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,319.0,321.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
-macprotest0.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,TRUE,,amazonaws.com,,,"[""\""password\"""",""Forgot your Password?"",""type=\""password\""""]",
 macprotest1.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,,,cloudfront.net,,,"[""\""password\"""",""Forgot your Password?"",""type=\""password\""""]",
 mc-review.onemac.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,1094.0,5943.0,,,,,,TRUE,TRUE,cloudfront.net,,,,
 mc-review-val.onemac.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,347.0,2723.0,,,,,,TRUE,TRUE,cloudfront.net,,,,
@@ -1057,6 +1061,7 @@ medicarerebates.helpdesk.cms.gov,cms.gov,Department of Health and Human Services
 mmshub.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,TRUE,,amazonaws.com,,,,TRUE
 mtf.helpdesk.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,2466.0,4779.0,,,,,TRUE,TRUE,TRUE,cloudfront.net,,,,
 onemac.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,TRUE,,cloudfront.net,,,,
+openpaymentsdata.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,133651.0,490952.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,,
 portaldev.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,TRUE,TRUE,,edgekey.net,,,,TRUE
 portallab.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,115.0,175.0,,,,,TRUE,TRUE,,edgekey.net,,,,TRUE
 portalval.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,12774.0,59814.0,,,,,TRUE,TRUE,,edgekey.net,,,,TRUE
@@ -1075,6 +1080,7 @@ si.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare 
 snyk.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,,TRUE,github.io,,,,
 vdildap.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,,,,,,,TRUE
 webpricer.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,112600.0,90420.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
+webpricer.mps.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,12106.0,8480.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
 wms-mmdl.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,,,,,,,
 wms-mmdl-val.cms.gov,cms.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,,,,,,,
 egrants.cns.gov,cns.gov,Corporation for National and Community Service,AmeriCorps,45429.0,406780.0,,,,,TRUE,TRUE,,azurefd.us,,,"[""\""password\"""",""Forgot your Password?"",""type=\""password\""""]",
@@ -1099,7 +1105,6 @@ bioguideretro.congress.gov,congress.gov,Library of Congress,,,,,,,,,,,,,,,
 congress.gov,congress.gov,Library of Congress,,,,,,,,,TRUE,,,,,,TRUE
 constitution.congress.gov,congress.gov,Library of Congress,,,,,,,,,TRUE,,,,,,TRUE
 connect.gov,connect.gov,Department of Agriculture,Office of Chief Information Officer,,,,,,,,TRUE,TRUE,,,,,
-apps.conservation.gov,conservation.gov,Department of the Interior,United States Geological Survey,884.0,2484.0,,,,,TRUE,TRUE,TRUE,cloudfront.net,,,,
 conservation.gov,conservation.gov,Department of the Interior,United States Geological Survey,2353.0,9760.0,,,,,,TRUE,,,,,,
 complaint.consumerfinance.gov,consumerfinance.gov,Consumer Financial Protection Bureau,,,,,,,,,TRUE,,amazonaws.com,,,,
 consumerfinance.gov,consumerfinance.gov,Consumer Financial Protection Bureau,,6505281.0,8691208.0,,,,,TRUE,TRUE,,akamaitechnologies.com,,,"[""\""password\""""]",TRUE
@@ -1109,6 +1114,7 @@ surveys.consumerfinance.gov,consumerfinance.gov,Consumer Financial Protection Bu
 consumersentinel.gov,consumersentinel.gov,Federal Trade Commission,,,,,,,,,,,cloudfront.net,,,,
 register.consumersentinel.gov,consumersentinel.gov,Federal Trade Commission,,,,,,,,,,,cloudfront.net,,,,
 copyright.gov,copyright.gov,Library of Congress,,,,,,,True,,TRUE,,,,,,TRUE
+help.copyright.gov,copyright.gov,Library of Congress,,,,,,,,,TRUE,,amazonaws.com,,,,
 publicrecords.copyright.gov,copyright.gov,Library of Congress,,,,,,,,,TRUE,,,,,,TRUE
 upload.eco.copyright.gov,copyright.gov,Library of Congress,,,,,,,,,,,,,,,
 councils.gov,councils.gov,General Services Administration,Office of Governmentwide Policy,5305.0,9225.0,,TRUE,,,TRUE,TRUE,TRUE,,cloud.gov Pages,,,TRUE
@@ -1136,7 +1142,7 @@ cssbmb.gov,cssbmb.gov,U.S. Commission on Civil Rights,Commission on the Social S
 ac.cto.mil,cto.mil,Department of Defense,,6960.0,8369.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
 rt.cto.mil,cto.mil,Department of Defense,,,,,,,,,TRUE,,,WordPress,,,TRUE
 stib.cto.mil,cto.mil,Department of Defense,,,,,,,,,TRUE,,,WordPress,,,TRUE
-cttso.gov,cttso.gov,Department of Defense,Office of the Secretary of Defense,,,,,,,,TRUE,,,,,,
+cttso.gov,cttso.gov,Department of Defense,Office of the Secretary of Defense,,,,,,,,,,,,,,
 specs.cttso.gov,cttso.gov,Department of Defense,Office of the Secretary of Defense,,,,,,,,,,,,,,
 cuidadodesalud.gov,cuidadodesalud.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,172665.0,283392.0,,,,,,TRUE,,akamaitechnologies.com,,,"[""\""password\""""]",
 cwcweb.cwc.gov,cwc.gov,Department of Commerce,Bureau of Industry and Security,,,,,,,,,,cloudflare.net,,,,
@@ -1270,6 +1276,7 @@ militarychildcare.csd.disa.mil,disa.mil,Department of Defense,,,,,,,,,,,,Drupal,
 storefront.disa.mil,disa.mil,Department of Defense,,,,,,,,,,,,,,,
 vssm.csd.disa.mil,disa.mil,Department of Defense,,,,,,,,,,,,,,,
 disasterassistance.gov,disasterassistance.gov,Department of Homeland Security,Federal Emergency Management Agency,744636.0,1111832.0,,,,,TRUE,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
+diu.mil,diu.mil,Department of Defense,,,,,,,,,TRUE,,amazonaws.com,Contentful,,,
 amps1.dla.mil,dla.mil,Department of Defense,,,,,,,,,,,,,,,
 business.dla.mil,dla.mil,Department of Defense,,,,,,,,,,,,,,,
 cage.dla.mil,dla.mil,Department of Defense,,,,,,,,,,,,,,,
@@ -1339,7 +1346,6 @@ olympus.doe.gov,doe.gov,Department of Energy,Office of the Chief Information Off
 pantex.doe.gov,doe.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,TRUE,amazonaws.com,Drupal,,,TRUE
 pcportal.doe.gov,doe.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
 phycocosm.jgi.doe.gov,doe.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,TRUE
-phytozome-next.jgi.doe.gov,doe.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
 phytozome-v13.jgi.doe.gov,doe.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,,WordPress,,,TRUE
 pir.doe.gov,doe.gov,Department of Energy,Office of the Chief Information Officer,7918.0,12537.0,,,,,TRUE,TRUE,,,,,,
 projects.jgi.doe.gov,doe.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
@@ -1427,7 +1433,6 @@ training.deeoic.dol.gov,dol.gov,Department of Labor,,71.0,833.0,,,,,TRUE,TRUE,,a
 training.dlhwc.dol.gov,dol.gov,Department of Labor,,37.0,263.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 training.dmp.dol.gov,dol.gov,Department of Labor,,64.0,379.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 training.ecomp.dol.gov,dol.gov,Department of Labor,,4261.0,6830.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
-training.owcp.dol.gov,dol.gov,Department of Labor,,,,,,,,,TRUE,,amazonaws.com,,,,
 training.owcp.industrypartners.dol.gov,dol.gov,Department of Labor,,48.0,314.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 vets4212.dol.gov,dol.gov,Department of Labor,,13.0,13.0,,,,,TRUE,TRUE,,amazonaws.com,,,"[""Forgot your Password?""]",
 wioaplans.dol.gov,dol.gov,Department of Labor,,27499.0,31587.0,,,TRUE,,TRUE,TRUE,TRUE,cloudfront.net,Drupal,login.gov,"[""Create Account""]",TRUE
@@ -1441,7 +1446,6 @@ ai.fmcsa.dot.gov,dot.gov,Department of Transportation,,7.0,7.0,,,,True,,TRUE,,na
 bridge.flhd.fhwa.dot.gov,dot.gov,Department of Transportation,,,,,,,,,TRUE,TRUE,,,,"[""\""password\"""",""\""userid\"""",""type=\""password\""""]",
 cdlis.dot.gov,dot.gov,Department of Transportation,,,,,,,,,TRUE,,,,,,
 chat.seavision.volpe.dot.gov,dot.gov,Department of Transportation,,,,,,,,,,,amazonaws.com,,,,
-clearinghouse.fmcsa.dot.gov,dot.gov,Department of Transportation,,,,,,,,,TRUE,,natss-aws.us,,,,
 cmfclearinghouse.fhwa.dot.gov,dot.gov,Department of Transportation,,14146.0,40080.0,,,,,TRUE,TRUE,,,,,,TRUE
 complaint.fmcsa.dot.gov,dot.gov,Department of Transportation,,50997.0,63201.0,,,,,TRUE,TRUE,,akamaitechnologies.com,,,,
 crssintranet.cdan.dot.gov,dot.gov,Department of Transportation,,,,,,,,,,,,,,,
@@ -1546,7 +1550,6 @@ erdc-library.erdc.dren.mil,dren.mil,Department of Defense,,,,,,,,,TRUE,,,,,,
 ewn.erdc.dren.mil,dren.mil,Department of Defense,,,,,,,,,TRUE,,,WordPress,,,TRUE
 listbuilder.erdc.dren.mil,dren.mil,Department of Defense,,,,,,,,,TRUE,,,,,,
 mrsi.erdc.dren.mil,dren.mil,Department of Defense,,5261.0,10288.0,,,,,TRUE,TRUE,TRUE,,,,,
-mtc.erdc.dren.mil,dren.mil,Department of Defense,,,,,,,,,TRUE,,,,,,
 nano.el.erdc.dren.mil,dren.mil,Department of Defense,,,,,,,,,TRUE,,,,,,
 odd.el.erdc.dren.mil,dren.mil,Department of Defense,,,,,,,,,TRUE,,,,,,TRUE
 operations.erdc.dren.mil,dren.mil,Department of Defense,,,,,,,,,TRUE,,,,,,TRUE
@@ -1676,7 +1679,6 @@ tfa-auth.ed.gov,ed.gov,Department of Education,Office of the Chief Information O
 title2.ed.gov,ed.gov,Department of Education,Office of the Chief Information Officer,,,,,,,,TRUE,,cloudfront.net,,,"["">Sign In<""]",
 train21apr.ed.gov,ed.gov,Department of Education,Office of the Chief Information Officer,,,,,,,,TRUE,,amazonaws.com,,,,
 training2.msix.ed.gov,ed.gov,Department of Education,Office of the Chief Information Officer,,,,,,,,TRUE,,amazonaws.com,,,,
-training.msix.ed.gov,ed.gov,Department of Education,Office of the Chief Information Officer,,,,,,,,TRUE,,amazonaws.com,,,,
 transfer.ies.ed.gov,ed.gov,Department of Education,Office of the Chief Information Officer,,,,,,,,,,qipservices.com,,,"[""\""password\""""]",
 trio.ed.gov,ed.gov,Department of Education,Office of the Chief Information Officer,,,,,,,,TRUE,,cloudfront.net,,,,
 trn.dmcseddebt.ed.gov,ed.gov,Department of Education,Office of the Chief Information Officer,,,,,,,,,,akamaitechnologies.com,,,,
@@ -1713,8 +1715,10 @@ arpa-e-epic.energy.gov,energy.gov,Department of Energy,Office of the Chief Infor
 arpa-e-foa.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,17.0,3.0,,,,,,,,,,,,
 betterbuildingssolutioncenter.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,45524.0,73524.0,,,,,TRUE,TRUE,,,Drupal,,,TRUE
 bsesc.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,TRUE,,Drupal,,,TRUE
+buildingdata.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,cloudfront.net,,,,
 buildingenergyscore.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,3130.0,18798.0,,,,,TRUE,TRUE,TRUE,,,,"[""\""password\"""",""\""user_email\"""",""\""user_password\"""",""Forgot your Password?"",""id=\""new_user\"""",""type=\""password\""""]",
 cams.nnsa.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,,,,,,,
+cleancities.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,8111.0,22738.0,,,,True,TRUE,TRUE,,amazonaws.com,,,,TRUE
 cyberfire.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
 dart.loanprograms.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,,,,,,,
 docs.amsc.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,,,,,,,
@@ -1728,7 +1732,6 @@ energydashboard.energy.gov,energy.gov,Department of Energy,Office of the Chief I
 energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,2963057.0,4268509.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,
 entrustadmin10.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,18.0,106.0,,,,,TRUE,TRUE,,,,,,
 epact.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,1258.0,6553.0,,,,True,TRUE,TRUE,,amazonaws.com,,,,TRUE
-ess.science.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,23928.0,61924.0,,,,,TRUE,TRUE,,,WordPress,,,
 exchange.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,41681.0,203505.0,,,,,TRUE,TRUE,TRUE,,,,,
 federalfleets.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,365.0,829.0,,,,,TRUE,TRUE,,,,,"[""\""password\"""",""\""user_email\"""",""\""user_password\"""",""id=\""new_user\"""",""type=\""password\""""]",
 fempcentral.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,133.0,369.0,,,,,TRUE,TRUE,,amazonaws.com,,accounts.google.com,,
@@ -1745,6 +1748,7 @@ nationalcoalcouncil.energy.gov,energy.gov,Department of Energy,Office of the Chi
 navalnuclearlab.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,10734.0,49591.0,,,,,,TRUE,,awsglobalaccelerator.com,,,,
 ncc.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,2942.0,3853.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,,
 netl-exchange.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,73.0,10.0,,,,,,,,,,,,
+nsddkmw.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
 nsrc.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
 oced-exchange.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,,,,,,,,,,,,,,
 ost-recruit.energy.gov,energy.gov,Department of Energy,Office of the Chief Information Officer,1058.0,1150.0,,,,,TRUE,TRUE,,,,,,
@@ -1804,7 +1808,6 @@ cwns.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
 data.epa.gov,epa.gov,Environmental Protection Agency,,404.0,491.0,,,,True,TRUE,TRUE,TRUE,,,,,TRUE
 dis.epa.gov,epa.gov,Environmental Protection Agency,,7105.0,23801.0,,,,True,TRUE,TRUE,,,,,,TRUE
 easey.epa.gov,epa.gov,Environmental Protection Agency,,12874.0,94710.0,TRUE,,,,,,,cloud.gov,,,,
-echo.epa.gov,epa.gov,Environmental Protection Agency,,823584.0,1144136.0,,,,True,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 edap.epa.gov,epa.gov,Environmental Protection Agency,,10107.0,14882.0,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
 efile.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
 encromerr.epa.gov,epa.gov,Environmental Protection Agency,,15.0,40.0,,,,,,TRUE,,,,,"[""\""password\"""",""\""userid\"""",""showpassword"",""type=\""password\""""]",
@@ -1871,8 +1874,10 @@ raven.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
 rconnect-public.epa.gov,epa.gov,Environmental Protection Agency,,1394.0,1481.0,,,,,,,,,,,,
 rcrainfo.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,TRUE,,amazonaws.com,,,"[""\""password\"""",""\""userid\"""","">Sign In<"",""showpassword"",""type=\""password\""""]",
 rcrapublic.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,TRUE,,amazonaws.com,,,,TRUE
+response.epa.gov,epa.gov,Environmental Protection Agency,,49887.0,91767.0,,,,True,TRUE,TRUE,TRUE,,,,,TRUE
 riverstreamassessment.epa.gov,epa.gov,Environmental Protection Agency,,917.0,2114.0,,,,True,TRUE,TRUE,TRUE,,,,,TRUE
 rtp-evdi.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
+scribenet.response.epa.gov,epa.gov,Environmental Protection Agency,,271.0,3555.0,,,,True,TRUE,TRUE,TRUE,,,,,TRUE
 search.epa.gov,epa.gov,Environmental Protection Agency,,100260.0,110539.0,,,,,,,,,,,,
 seatool.epa.gov,epa.gov,Environmental Protection Agency,,88.0,340.0,,,,True,TRUE,TRUE,,,,,,TRUE
 securefoia.epa.gov,epa.gov,Environmental Protection Agency,,2209.0,7220.0,,,,,,,,,,,,
@@ -1896,6 +1901,7 @@ ves.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
 vgpenoi.epa.gov,epa.gov,Environmental Protection Agency,,737.0,3509.0,,,,,,TRUE,,cloudflare.net,,,,
 vmcardinal.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
 vmroadrunner.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
+wamssoprd.epa.gov,epa.gov,Environmental Protection Agency,,117028.0,161466.0,,,,,,,,,,,,
 wamssostg.epa.gov,epa.gov,Environmental Protection Agency,,913.0,1393.0,,,,,,,,,,,,
 wamweb11gdev.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
 wamweb11gprd.epa.gov,epa.gov,Environmental Protection Agency,,,,,,,,,,,,,,,
@@ -1910,6 +1916,7 @@ workplace.lbd.epa.gov,epa.gov,Environmental Protection Agency,,44.0,70.0,,,,,TRU
 yosemite.epa.gov,epa.gov,Environmental Protection Agency,,620788.0,629807.0,,,,,TRUE,TRUE,,,,,,
 einvoicedr.esc.gov,esc.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,,,,,,,
 eseclab.gov,eseclab.gov,Government Accountability Office,,,,,,,,,,,,,,"[""\""password\""""]",
+esgrevents.mil,esgrevents.mil,Department of Defense,,,,,,,,,TRUE,,,,,,
 maps.esgrevents.mil,esgrevents.mil,Department of Defense,,,,,,,,,TRUE,,,,,,TRUE
 esgr.mil,esgr.mil,Department of Defense,,,,,,,,,TRUE,,,,,,
 evergladesrestoration.gov,evergladesrestoration.gov,Department of the Interior,,,,,,,,,TRUE,,,,,,TRUE
@@ -1942,6 +1949,7 @@ faapaveair.faa.gov,faa.gov,Department of Transportation,Federal Aviation Adminis
 fast.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,TRUE
 help.myaccess.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,TRUE,edgekey.net,,,,
 hf.tc.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,
+hotline.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,amazonaws.com,,,,
 iacra.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,"[""\""password\"""",""type=\""password\""""]",
 iacratraining.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,
 labcapabilities.npn.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,"[""\""password\"""",""type=\""password\""""]",
@@ -1962,9 +1970,9 @@ uasdoc.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administrat
 uas-support.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,amazonaws.com,,,,
 vdrp.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,
 wbpp.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,amazonaws.com,,,,
-weathercams.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,
 webdatasheet.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,
 webfcr.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,,,edgekey.net,,,,TRUE
+wildlife.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,
 wmtscheduler.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,
 wmtschedulertest.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,,edgekey.net,,,,
 workforce.faa.gov,faa.gov,Department of Transportation,Federal Aviation Administration,,,,,,,,TRUE,TRUE,amazonaws.com,,,"[""\""password\"""",""showpassword""]",
@@ -2053,7 +2061,6 @@ extstsp.fdic.gov,fdic.gov,Federal Deposit Insurance Corporation,,,,,,,,,,,azuref
 fdic.gov,fdic.gov,Federal Deposit Insurance Corporation,,3458695.0,4255256.0,,,,,TRUE,TRUE,TRUE,akamaitechnologies.com,Drupal,,,TRUE
 household-survey-d.fdic.gov,fdic.gov,Federal Deposit Insurance Corporation,,191.0,426.0,TRUE,,,,TRUE,TRUE,,cloud.gov,,,,TRUE
 household-survey.fdic.gov,fdic.gov,Federal Deposit Insurance Corporation,,20296.0,41848.0,TRUE,,,,TRUE,TRUE,,cloud.gov,,,,TRUE
-household-survey-q.fdic.gov,fdic.gov,Federal Deposit Insurance Corporation,,147.0,615.0,TRUE,,,,TRUE,TRUE,,cloud.gov,,,,TRUE
 nonbank.fdicconnect.fdic.gov,fdic.gov,Federal Deposit Insurance Corporation,,,,,,,,,TRUE,,azurefd.net,,,"["">Sign In<""]",
 orders.fdic.gov,fdic.gov,Federal Deposit Insurance Corporation,,,,,,,,,TRUE,,amazonaws.com,,,,
 playmoneysmart.fdic.gov,fdic.gov,Federal Deposit Insurance Corporation,,,,,,,,TRUE,TRUE,,azurefd.net,,,,TRUE
@@ -2140,6 +2147,7 @@ iftdss.firenet.gov,firenet.gov,Department of the Interior,National Wildfire Coor
 wfdss.firenet.gov,firenet.gov,Department of the Interior,National Wildfire Coordinating Group,,,,,,,,TRUE,,cloudfront.net,,,,
 2014-2018.firstnet.gov,firstnet.gov,Department of Commerce,National Telecommunications and Information Administration,,,,,,,,,,azurewebsites.net,,,,
 5x5.firstnet.gov,firstnet.gov,Department of Commerce,National Telecommunications and Information Administration,,,,,,,,TRUE,,azurefd.net,Drupal,,,
+firstrespondertraining.gov,firstrespondertraining.gov,Department of Homeland Security,Federal Emergency Management Agency,39810.0,68167.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,,,,TRUE
 fitness.gov,fitness.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,,,,,,,,TRUE,,,WordPress,,"["">Sign In<""]",
 fjc.gov,fjc.gov,Federal Judicial Center,,,,,,,,,TRUE,,,Drupal,,,TRUE
 fleta.gov,fleta.gov,Department of Homeland Security,Federal Law Enforcement Training Center,5071.0,9545.0,,,,,TRUE,TRUE,TRUE,akamaitechnologies.com,Drupal,,,TRUE
@@ -2213,6 +2221,7 @@ fvap.gov,fvap.gov,Department of Defense,Office of the Secretary of Defense,,,,,,
 apps.fws.gov,fws.gov,Department of the Interior,United States Fish and Wildlife Service,4526.0,15370.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,"[""\""password\""""]",
 ecos.fws.gov,fws.gov,Department of the Interior,United States Fish and Wildlife Service,7.0,7.0,,,,,,,,amazonaws.com,,,,
 edecs.fws.gov,fws.gov,Department of the Interior,United States Fish and Wildlife Service,,,,,,,,TRUE,,,,,,
+fawiki.fws.gov,fws.gov,Department of the Interior,United States Fish and Wildlife Service,,,,,,,,,,amazonaws.com,,,,TRUE
 fis.fws.gov,fws.gov,Department of the Interior,United States Fish and Wildlife Service,,,,,,,,,,amazonaws.com,,,,
 fws.gov,fws.gov,Department of the Interior,United States Fish and Wildlife Service,3076536.0,3740767.0,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 icrcc.fws.gov,fws.gov,Department of the Interior,United States Fish and Wildlife Service,3985.0,4661.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,,TRUE
@@ -2244,12 +2253,14 @@ api.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Scien
 apistaging.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,,,,,,,TRUE,TRUE,,amazonaws.com,,,,
 dataentry.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,5354.0,6414.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 dataentrystagingnew.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,192.0,277.0,,,,,TRUE,TRUE,,amazonaws.com,,,"["">Sign In<""]",TRUE
+datasearch.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,522.0,737.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 datasearchstaging.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,315.0,355.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 datasearchstagingnew.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,48.0,71.0,,,,,TRUE,TRUE,,amazonaws.com,,,"["">Sign In<""]",TRUE
 devnew2.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,,,,,,,,,,amazonaws.com,,,,
 globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,5124835.0,5197595.0,,,,,TRUE,TRUE,,amazonaws.com,,,"["">Sign In<""]",TRUE
 training.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,,,,,,,,,,amazonaws.com,,,,
 visstaging.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,258.0,315.0,,,,,TRUE,TRUE,,amazonaws.com,,,"["">Sign In<""]",TRUE
+visstagingnew.globe.gov,globe.gov,National Aeronautics and Space Administration,NASA Science Data Systems Branch,301.0,604.0,,,,,TRUE,TRUE,,amazonaws.com,,,"["">Sign In<""]",TRUE
 gmta.gov,gmta.gov,Department of Health and Human Services,"Office of Grants, Division of Workforce Development",,,,,,,,,,amazonaws.com,,,"["">Sign In<""]",
 godirect.gov,godirect.gov,Department of the Treasury,Bureau of the Fiscal Service,,,,,,,,TRUE,TRUE,akamaitechnologies.com,,,,TRUE
 go.gov,go.gov,General Services Administration,Federal Acquisition Service,46642.0,50027.0,,,,,TRUE,TRUE,,cloudfront.net,,,,TRUE
@@ -2309,6 +2320,7 @@ d2d.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,20779.0,419
 dhsadvantage.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,1444.0,13246.0,,,,,TRUE,TRUE,,,,,,
 digitalcorps.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,2322.0,4272.0,TRUE,TRUE,,,TRUE,TRUE,TRUE,cloud.gov,cloud.gov Pages,,,TRUE
 disposal.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,13423.0,46547.0,,,,,,TRUE,TRUE,amazonaws.com,,,,
+ebuy.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,438030.0,1885735.0,,,,,TRUE,TRUE,TRUE,,,,,
 eis-public-pricer.eos.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,4592.0,8394.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 eoffer.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,31354.0,296113.0,,,,,TRUE,TRUE,TRUE,,,,,
 eoffer-test2.fas.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,,,,,,,TRUE,TRUE,,,,,,
@@ -2343,6 +2355,7 @@ portalguard.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,,,,
 portal.usaccess.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,179814.0,1008824.0,,,,,,,,,,,,
 publiccourts.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,,,,,,,,TRUE,,,,,,
 rap.usaccess.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,,,,,,,,,,,,,,
+ret.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,859.0,3378.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 securefoia.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,1018.0,3924.0,,,,,,,,,,,,
 services.usaccess.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,,,,,,,,TRUE,,,,,,
 smartpay.gsa.gov,gsa.gov,General Services Administration,Office of GSA IT,83515.0,138208.0,,,,True,TRUE,TRUE,TRUE,amazonaws.com,,,,TRUE
@@ -2446,6 +2459,7 @@ aasis.omha.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the
 agreementbuilder.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,,,,,,,,,,amazonaws.com,Drupal,,,
 ams.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,,,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
 aspe.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,243127.0,303191.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,Drupal,,,TRUE
+asprready.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,,,,,,,,,,amazonaws.com,,,,
 asprtracie.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,32741.0,39816.0,,,,,TRUE,TRUE,,cloudfront.net,,,,TRUE
 bdr.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,,,,,,,,TRUE,TRUE,,,,"[""\""password\"""","">Sign In<"",""Create Account""]",
 cccm.thinkculturalhealth.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,6641.0,199122.0,,,,,TRUE,TRUE,,,,,,
@@ -2517,6 +2531,7 @@ wethinktwice.acf.hhs.gov,hhs.gov,Department of Health and Human Services,Office 
 xms.hhs.gov,hhs.gov,Department of Health and Human Services,Office of the Secretary of Health and Human Services,,,,,,,,,TRUE,,,,,
 hispanicheritagemonth.gov,hispanicheritagemonth.gov,Library of Congress,,,,,,,,,TRUE,,,,,,
 bot.hiv.gov,hiv.gov,Department of Health and Human Services,Office of the Assistant Secretary for Health,,,,,,,,TRUE,,cloudfront.net,,,,
+hiv.gov,hiv.gov,Department of Health and Human Services,Office of the Assistant Secretary for Health,191689.0,220263.0,,,,,,,,awsglobalaccelerator.com,,,,TRUE
 locator.hiv.gov,hiv.gov,Department of Health and Human Services,Office of the Assistant Secretary for Health,14234.0,23764.0,,,,,TRUE,TRUE,,cloudfront.net,,,,TRUE
 positivespin.hiv.gov,hiv.gov,Department of Health and Human Services,Office of the Assistant Secretary for Health,,,,,,,TRUE,TRUE,,cloudfront.net,,,,
 homes.mil,homes.mil,Department of Defense,,,,,,,,,,,,,,,
@@ -2535,7 +2550,6 @@ allen.house.gov,house.gov,United States House of Representatives,House of Repres
 amodei.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 amo.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 appropriations.house.gov,house.gov,United States House of Representatives,House of Representatives,1.0,1.0,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-armedservices.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 arrington.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 assistantdemocraticleader.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 auchincloss.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
@@ -2547,23 +2561,24 @@ balderson.house.gov,house.gov,United States House of Representatives,House of Re
 balint.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 barragan.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,
 barr.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
+barrymoore.house.gov,house.gov,United States House of Representatives,House of Representatives,1.0,1.0,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 baumgartner.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
 beatty.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
+bell.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 benniethompson.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 bentz.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 bera.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 bergman.house.gov,house.gov,United States House of Representatives,House of Representatives,2.0,2.0,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 beyer.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
-bice.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 biggs.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
+bilirakis.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 biofuelscaucus-adriansmith.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 bishop.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
+blackmaternalhealthcaucus-underwood.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 blakemoore.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 bluedogs-gluesenkampperez.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,
 bobbyscott.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 boebertforms.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,
-boebert.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-bonamici.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 bost.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
 boyle.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,
 bresnahan.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
@@ -2577,7 +2592,6 @@ cao.house.gov,house.gov,United States House of Representatives,House of Represen
 capac.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 carbajal.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 carey.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
-carson.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 carter.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 casar.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 case.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
@@ -2598,6 +2612,7 @@ clayhigginsforms.house.gov,house.gov,United States House of Representatives,Hous
 clayhiggins.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
 cleaver.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 clerk.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
+cline.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 cloud.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,
 clyburn.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,edgekey.net,WordPress,,"[""\""password\"""",""type=\""password\""""]",TRUE
 clyde.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
@@ -2607,11 +2622,9 @@ collins.house.gov,house.gov,United States House of Representatives,House of Repr
 comer.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
 conaway.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 conduct.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-congressionalblockchaincaucus-schweikert.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,
 congressionalserviceorganizationcaucus-thompson.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 correa.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 costa.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-courtney.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 craiggoldman.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 craig.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 crane.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,
@@ -2623,6 +2636,7 @@ crow.house.gov,house.gov,United States House of Representatives,House of Represe
 cuellar.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 davids.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 davidson.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
+davis.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 dean.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 debbiedingell.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 delacruz.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
@@ -2652,7 +2666,6 @@ democrats-smallbusiness.house.gov,house.gov,United States House of Representativ
 democrats-transportation.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 democrats-veterans.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 democrats-waysandmeans.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,
-desaulnier.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 desjarlais.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 digitalprf.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,edgekey.net,,,,
 directory.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,,,akamaitechnologies.com,,,,TRUE
@@ -2661,6 +2674,8 @@ disclosurespreview.house.gov,house.gov,United States House of Representatives,Ho
 docs.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,,,akamaitechnologies.com,,,,
 doggett.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 donalds.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
+dondavis.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
+downing.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 dpcc.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 dunn.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 dustyjohnson.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
@@ -2706,7 +2721,6 @@ fuller.house.gov,house.gov,United States House of Representatives,House of Repre
 gabeevans.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 garamendi.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
 garbarino.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-gillen.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 gimenez.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 gluesenkampperez.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,
 goldman.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
@@ -2735,6 +2749,7 @@ himes.house.gov,house.gov,United States House of Representatives,House of Repres
 hinson.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 hispanicconference-gonzales.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 history.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
+homeland.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,
 houlahan.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 house.gov,house.gov,United States House of Representatives,House of Representatives,1.0,1.0,,,,True,,TRUE,,awsglobalaccelerator.com,Drupal,,,TRUE
 hoyer.house.gov,house.gov,United States House of Representatives,House of Representatives,1.0,1.0,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
@@ -2789,7 +2804,6 @@ lindasanchez.house.gov,house.gov,United States House of Representatives,House of
 litigationtaskforce.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,
 live.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 lobbyingdisclosure.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,
-lofgren.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 loudermilk.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
 lucas.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 luna.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
@@ -2841,7 +2855,6 @@ nadler.house.gov,house.gov,United States House of Representatives,House of Repre
 naturalresources.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 neal.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
 neguse.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-nehls.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 newdemocratcoalition.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 newhouse.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 nikemawilliams.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
@@ -2871,7 +2884,6 @@ perry.house.gov,house.gov,United States House of Representatives,House of Repres
 pfluger.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 pingree.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 plaskett.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
-pou.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 prekcaucus-castro.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 pressgallery.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 pressley.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,
@@ -2904,6 +2916,7 @@ salazar.house.gov,house.gov,United States House of Representatives,House of Repr
 salinas.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 sarajacobs.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 scaliseforms.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,
+scalise.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 scanlon.house.gov,house.gov,United States House of Representatives,House of Representatives,1.0,1.0,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 schmidt.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 schneider.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
@@ -2924,7 +2937,6 @@ sorensen.house.gov,house.gov,United States House of Representatives,House of Rep
 soto.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 spartz.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 stansbury.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-stauber.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 stefanik.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 steil.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 steube.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,
@@ -2937,7 +2949,6 @@ sykes.house.gov,house.gov,United States House of Representatives,House of Repres
 sylviagarcia.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 taskforce.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 taskforce-kelly.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-taylor.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 tenney.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 thompson.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 tiffany.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
@@ -2950,7 +2961,6 @@ torres.house.gov,house.gov,United States House of Representatives,House of Repre
 trahan.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 tran.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,TRUE
 transparencycaucus-quigley.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
-transportation.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 trentkelly.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 troycarter.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 turner.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
@@ -2960,6 +2970,7 @@ valadao.house.gov,house.gov,United States House of Representatives,House of Repr
 valleyfevertaskforce-schweikert.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 vanduyne.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 vasquez.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
+veasey.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,
 velazquez.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 veterans.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 vindman.house.gov,house.gov,United States House of Representatives,House of Representatives,,,,,,,,TRUE,,akamaitechnologies.com,WordPress,,,
@@ -3036,6 +3047,7 @@ testextservices.hud.gov,hud.gov,Department of Housing and Urban Development,,,,,
 webapps.hud.gov,hud.gov,Department of Housing and Urban Development,,,,,,,,,,,,,,,
 hudhomestore.gov,hudhomestore.gov,Department of Housing and Urban Development,,325843.0,1248201.0,,,,,TRUE,TRUE,,,,,"["">Sign In<""]",
 archives.huduser.gov,huduser.gov,Department of Housing and Urban Development,Assistant Secretary for Policy Development and Research,,,,,,,,,,amazonaws.com,,,,
+huduser.gov,huduser.gov,Department of Housing and Urban Development,Assistant Secretary for Policy Development and Research,617487.0,1214560.0,,,,,TRUE,TRUE,TRUE,awsglobalaccelerator.com,Drupal,,,TRUE
 lihtc.huduser.gov,huduser.gov,Department of Housing and Urban Development,Assistant Secretary for Policy Development and Research,,,,,,,,,,amazonaws.com,,,,
 qct.huduser.gov,huduser.gov,Department of Housing and Urban Development,Assistant Secretary for Policy Development and Research,,,,,,,,,,amazonaws.com,,,,
 webstore.huduser.gov,huduser.gov,Department of Housing and Urban Development,Assistant Secretary for Policy Development and Research,,,,,,,,,,amazonaws.com,,,,
@@ -3159,6 +3171,7 @@ anaconda.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training A
 angell.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,852.0,1540.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 arecibo.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,484.0,849.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 atterbury.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1338.0,2697.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
+bamberg.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1541.0,3096.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 benjaminlhooks.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1603.0,2954.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 blueridge.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,878.0,1523.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 boxelder.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,863.0,1676.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
@@ -3188,7 +3201,6 @@ flatwoods.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training 
 flintgenesee.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,832.0,1439.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 flinthills.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1127.0,2207.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 fortsimcoe.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,784.0,1744.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
-fredgacosta.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1336.0,2661.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 frenchburg.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,419.0,774.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 gadsden.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,899.0,1831.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 gary.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,5157.0,9900.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
@@ -3196,6 +3208,7 @@ glenmont.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training A
 greatonyx.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,368.0,722.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 guthrie.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1957.0,3946.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 harpersferry.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,736.0,1373.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
+hartford.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1222.0,2176.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 hawaii.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1537.0,2889.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 huberthhumphrey.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,1645.0,3415.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
 indypendence.jobcorps.gov,jobcorps.gov,Department of Labor,Employment and Training Administration,495.0,910.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,
@@ -3269,6 +3282,7 @@ studyabroad.jusfc.gov,jusfc.gov,Japan-United States Friendship Commission,,,,,,,
 acis.eoir.justice.gov,justice.gov,Department of Justice,,5542136.0,16123772.0,,,,,,,,,,,,
 civilrights.justice.gov,justice.gov,Department of Justice,,43187.0,179379.0,TRUE,,,,TRUE,TRUE,TRUE,cloud.gov,,,,
 connect3.justice.gov,justice.gov,Department of Justice,,,,,,,,,,,,,,,
+ereg.eoir.justice.gov,justice.gov,Department of Justice,,17220.0,42059.0,,,,,TRUE,TRUE,,,,,,
 foia.eoir.justice.gov,justice.gov,Department of Justice,,,,,,,,,,,,,,,
 justice.gov,justice.gov,Department of Justice,,16896691.0,25851910.0,,,,True,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 oig.justice.gov,justice.gov,Department of Justice,,73207.0,198351.0,,,,,TRUE,TRUE,TRUE,acquia-sites.com,Drupal,,,TRUE
@@ -3281,6 +3295,8 @@ usaremote.justice.gov,justice.gov,Department of Justice,,,,,,,,,,,,,,,
 jwod.gov,jwod.gov,United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,,,,,,,,TRUE,TRUE,,,,,
 lacoast.gov,lacoast.gov,Department of the Interior,United States Geological Survey,5236.0,7429.0,,,,,TRUE,TRUE,,,,,,
 agisportal.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,,,,,,,
+aphysics2.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,297.0,727.0,,,,,TRUE,TRUE,,amazonaws.com,,,"[""\""userid\""""]",
+aphysics.prod.cc.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,22.0,118.0,,,,,TRUE,TRUE,,cloudfront.net,,,"[""\""userid\""""]",
 cardsync-green-f5.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,,,,,,,
 cardsync.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,,,,,,,
 chi-nu-log-web-f5.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,,,,,,,
@@ -3291,7 +3307,7 @@ collab.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,127
 cryptocard-green-f5.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,,,,,,,
 cryptocard.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,,,,,,,
 cybershop.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,,,,,,,
-emergency.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,19.0,248.0,,,,,,TRUE,,cloudfront.net,,,,
+emergency.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,19.0,248.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
 engstandards.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,TRUE,,cloudfront.net,,,,TRUE
 eprr.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,474306.0,449451.0,,,,,TRUE,TRUE,,,,,,
 esp-ebz-ext-wc-f5.lanl.gov,lanl.gov,Department of Energy,Los Alamos National Laboratory,,,,,,,,,,,,,,
@@ -3361,7 +3377,6 @@ bedes-manager.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National La
 benefits.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,,,,,TRUE
 berkeleylab-erg.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,,,,,TRUE
 berkeleylabexperts.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,True,,TRUE,,cloudflare.net,WordPress,,,TRUE
-berkeleylabnext90.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,cloudflare.net,WordPress,,,TRUE
 berkelium.scs.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,,,,,,,TRUE
 bicoid.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,,,cloudflare.net,,,"[""\""password\"""",""type=\""password\""""]",
 bies.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,cloudflare.net,Drupal,,,TRUE
@@ -3441,6 +3456,7 @@ eta-intranet.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Lab
 eta-publications.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,cloudflare.net,Drupal,,,TRUE
 eta-safety.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,cloudflare.net,Drupal,,,TRUE
 ets.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,cloudflare.net,Drupal,,,TRUE
+ev-charging.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,,,,,TRUE
 evhelp.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,,,,,,,
 exagraph.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,,,TRUE,,,,,,TRUE
 exascale.lbl.gov,lbl.gov,Department of Energy,Lawrence Berkeley National Laboratory,,,,,,True,,TRUE,,cloudflare.net,WordPress,,,TRUE
@@ -3847,7 +3863,6 @@ portal.max.gov,max.gov,Executive Office of the President,Office of Management an
 data.mcc.gov,mcc.gov,Millennium Challenge Corporation,,,,,,,,TRUE,TRUE,,,WordPress,,,TRUE
 mcc.gov,mcc.gov,Millennium Challenge Corporation,,32688.0,53768.0,,TRUE,,True,TRUE,TRUE,TRUE,,cloud.gov Pages,,,TRUE
 registered.mda.mil,mda.mil,Department of Defense,,,,,,,,TRUE,TRUE,,,,,,
-data.medicaid.gov,medicaid.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,160210.0,205859.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,,TRUE
 mbescbesdev.medicaid.gov,medicaid.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,,,,,,,
 mbescbes.medicaid.gov,medicaid.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,,,,,,,
 mbescbesval0.medicaid.gov,medicaid.gov,Department of Health and Human Services,Centers for Medicare and Medicaid Services,,,,,,,,,,,,,,
@@ -4135,7 +4150,6 @@ gs6133avdc1.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration
 gs614-avdc1.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
 gs614-avdc1-pz.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
 gs618-glam1.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
-gs618-glihtl1.ndc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,33.0,396.0,,,,,TRUE,TRUE,,,,,,TRUE
 gs66-lambdaprd.ndc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,3.0,10.0,,,,,TRUE,TRUE,,,,,,TRUE
 gs66-vdclambda.ndc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,695.0,6006.0,,,,,TRUE,TRUE,,,,,,TRUE
 gs671-suske.ndc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,16101.0,18739.0,,,,,TRUE,TRUE,,,,,,
@@ -4158,7 +4172,6 @@ heasarc.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NAS
 helio.data.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,5197.0,7190.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 heliophysicsdata.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,870.0,1240.0,,,,,TRUE,TRUE,,,,,,TRUE
 hera.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,256.0,1631.0,,,,,TRUE,TRUE,,,,,,TRUE
-hesperia.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,18.0,24.0,,,,,TRUE,TRUE,,,,,,
 hesto.smce.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,amazonaws.com,WordPress,,,TRUE
 hic.msfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,TRUE
 hic.nsstc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,TRUE
@@ -4215,6 +4228,7 @@ laketahoe.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NA
 lambda.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,12586.0,32619.0,,,,,TRUE,TRUE,,,,,,TRUE
 lambda-phs.satcorps.smce.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,13.0,13.0,,,,,,,,amazonaws.com,,,,
 landweb.modaps.eosdis.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,54.0,530.0,,,,,,TRUE,,,,,,
+lasco6.nascom.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,26.0,157.0,,,,,TRUE,TRUE,,,,,,
 lbpw-ftp.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,,
 lbpw.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,459.0,1272.0,,,,,TRUE,TRUE,,,WordPress,,,
 ldas.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,3714.0,5230.0,,,,,TRUE,TRUE,,,Drupal,,,TRUE
@@ -4263,6 +4277,7 @@ ml.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Offi
 mls.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,709.0,1129.0,,,,,TRUE,TRUE,,,,,,
 mm.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,amazonaws.com,,,,
 mms.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,1645.0,7249.0,,,,True,TRUE,TRUE,,,,,,TRUE
+mmsvis.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,212.0,243.0,,,,,TRUE,TRUE,,,,,,
 mmt.earthdata.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,1222.0,14521.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
 modaps.modaps.eosdis.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,1192.0,1518.0,,,,,TRUE,TRUE,,,,,,
 modis-land.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,9917.0,38697.0,,,,True,TRUE,TRUE,,,,,,TRUE
@@ -4284,7 +4299,6 @@ my.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office o
 mysteries.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,164.0,175.0,,,,,TRUE,TRUE,,,,,,TRUE
 naif.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,14395.0,35190.0,,,,,TRUE,TRUE,,,,,,
 nari.arc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,11663.0,21423.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
-nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,8888045.0,14814455.0,,,,,TRUE,TRUE,,,WordPress,,,TRUE
 nasatoms.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,4418.0,4820.0,,,,,,,,,,,,
 nas.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,30396.0,44124.0,,,,,TRUE,TRUE,,,,,,TRUE
 nbi.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,148.0,2385.0,,,,,TRUE,TRUE,,,,,,
@@ -4327,6 +4341,7 @@ ott.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Off
 ozoneaq.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,3606.0,5112.0,,,,,TRUE,TRUE,,,,,,
 ozonewatch.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,22007.0,42572.0,,,,,TRUE,TRUE,,,,,,
 pace.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,3369.0,3613.0,,,,,TRUE,TRUE,,,,,,TRUE
+pandora.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,181.0,263.0,,,,,TRUE,TRUE,,,,,,
 parker.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,481.0,1010.0,,,,,TRUE,TRUE,,,,,,
 parts.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,472.0,689.0,,,,,TRUE,TRUE,,,,,,
 pds-engineering.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,3998.0,27958.0,,,,,TRUE,TRUE,,amazonaws.com,WordPress,,,
@@ -4350,6 +4365,7 @@ psss.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Of
 public.ksc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,16841.0,29303.0,,,,,TRUE,TRUE,,,WordPress,,"[""\""password\"""",""type=\""password\""""]",
 qaexternal.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,,TRUE
 radiojove.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,3347.0,6814.0,,,,,TRUE,TRUE,,,,,,TRUE
+rapweb.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,386.0,625.0,,,,,TRUE,TRUE,,,,,,
 ras.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
 reason.gesdisc.eosdis.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,WordPress,,,
 redirect.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,,
@@ -4376,6 +4392,7 @@ scicolloq.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,N
 sciencecareers.apps.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,2832.0,12499.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 science-data.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,14571.0,160466.0,,,,,TRUE,TRUE,,,,,,
 science.data.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,94965.0,127760.0,,,,,TRUE,TRUE,,amazonaws.com,Drupal,,,TRUE
+science.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,142439.0,179650.0,,,,,TRUE,TRUE,,,,,,
 science.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,13234.0,20281.0,,,,,TRUE,TRUE,,,,,,
 science.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,13961447.0,23504035.0,,,,,TRUE,TRUE,,,WordPress,,,TRUE
 scifli.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,41963.0,53803.0,,,,,TRUE,TRUE,,,WordPress,,,
@@ -4390,11 +4407,11 @@ search.earthdata.nasa.gov,nasa.gov,National Aeronautics and Space Administration
 searchpub.nssc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,,TRUE
 securefoia.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,"["">Sign In<""]",
 seec.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,7106.0,15704.0,,,,,TRUE,TRUE,,,,,,
+sewp-avi-lb-pz.sewp.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,4.0,8.0,,,,,,TRUE,,,,,,
 sewp.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,73693.0,325709.0,,,,,,TRUE,,,,,,
 sfa.ird.appdat.jsc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,76.0,149.0,,,,True,TRUE,TRUE,,,,,,TRUE
 sfa.ird.nmc.luna.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,512.0,1499.0,,,,True,TRUE,TRUE,,,,,,TRUE
 sfa.jsc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,671.0,2618.0,,,,True,TRUE,TRUE,,,,,,TRUE
-shemesh.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,855.0,1945.0,,,,,TRUE,TRUE,,,,,,
 sideshow.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,3310.0,6252.0,,,,,TRUE,TRUE,,,,,,
 simplex.giss.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,285.0,443.0,,,,,TRUE,TRUE,,,,,,
 sisl.jsc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,26.0,110.0,,,,,TRUE,TRUE,,,,,,
@@ -4409,13 +4426,13 @@ slsvvpub1sp.hosc.msfc.nasa.gov,nasa.gov,National Aeronautics and Space Administr
 slsvvpub2.hosc.msfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
 smap.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,4206.0,6167.0,,,,,TRUE,TRUE,,cloudfront.net,,,,TRUE
 smap.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,,
+snow.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,1898.0,2213.0,,,,,TRUE,TRUE,,,Drupal,,,TRUE
 snppl0.gesdisc.eosdis.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,WordPress,,,
 snpp-omps.gesdisc.eosdis.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,WordPress,,,
 snpp-sounder.gesdisc.eosdis.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,WordPress,,,
 so2.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,2.0,2.0,,,,,,,,,,,,
 software.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,24525.0,49873.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,TRUE
-sohodb.nascom.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,,
-soho.nascom.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,29374.0,35106.0,,,,,TRUE,TRUE,,,,,,
+sohoftp.nascom.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,261.0,426.0,,,,,TRUE,TRUE,,,,,,
 solar-b.msfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,29.0,277.0,,,,,TRUE,TRUE,,,,,,TRUE
 solarb.msfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,4603.0,4861.0,,,,,TRUE,TRUE,,,,,,TRUE
 solarscience.msfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,
@@ -4423,9 +4440,9 @@ solarsystem1.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration
 solc.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,,
 soma.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,1038.0,3770.0,,,,,TRUE,TRUE,,,,,,
 sounder.gesdisc.eosdis.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,WordPress,,,
+space.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,8020.0,13414.0,,,,,TRUE,TRUE,,,,,,
 spaceplace.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,1050042.0,3245497.0,,,,,TRUE,TRUE,,,,,,TRUE
 spaceradiation.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,163.0,434.0,,,,,,TRUE,,,,,,
-spdf.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,6463.0,10374.0,,,,,TRUE,TRUE,TRUE,,WordPress,,,TRUE
 spec.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,5366.0,5756.0,,,,,TRUE,TRUE,,,,,,
 speclib.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,13955.0,40699.0,,,,,TRUE,TRUE,,,,,,
 spinoff.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,44682.0,69716.0,,,,,TRUE,TRUE,,cloudfront.net,Drupal,,,TRUE
@@ -4456,6 +4473,7 @@ supplierportal.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administrati
 survey.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,56.0,419.0,,,,,TRUE,TRUE,,,,,,
 sw-eng.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,8922.0,17497.0,,,,,TRUE,TRUE,,,WordPress,,,
 swift.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,15383.0,19096.0,,,,,TRUE,TRUE,,,,,,TRUE
+swot.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,107347.0,217155.0,,,,,TRUE,TRUE,,cloudfront.net,,,,TRUE
 tads1.gesdisc.eosdis.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,WordPress,,,
 tcis.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,,,,,
 tda.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,,TRUE
@@ -4486,6 +4504,7 @@ tstport02sk.hosc.msfc.nasa.gov,nasa.gov,National Aeronautics and Space Administr
 tstport02sp.hosc.msfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,TRUE,,,,,"[""\""password\"""",""type=\""password\""""]",
 uavdb.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,40.0,62.0,,,,,TRUE,TRUE,,,,,,
 uavsar.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,3981.0,6693.0,,,,,TRUE,TRUE,,,,,,
+umbra.nascom.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,5814.0,7466.0,,,,,TRUE,TRUE,,,,,,
 uq.jpl.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,74.0,75.0,,,,,TRUE,TRUE,,,,,,
 uqtools.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,181.0,846.0,,,,,TRUE,TRUE,,,WordPress,,,
 urs.earthdata.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,10954413.0,11845354.0,,,,,TRUE,TRUE,,,,,"[""\""password\"""","">Forgot Password</a>"",""type=\""password\""""]",
@@ -4496,7 +4515,6 @@ viirsland.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,N
 visualization.genelab.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,233.0,420.0,,,,,,TRUE,,amazonaws.com,,,,
 visualization.osdr.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,1354.0,1852.0,,,,,,TRUE,,amazonaws.com,,,,TRUE
 vizss.czdt.smce.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,,,,,,,,,,amazonaws.com,,,,
-voyager.gsfc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,622.0,1639.0,,,,,TRUE,TRUE,TRUE,,,,,
 vulcan-cfd.larc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,334.0,649.0,,,,,TRUE,TRUE,,,,,,
 weather.dfrc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,873.0,1625.0,,,,,,,,,,,,
 weather.ndc.nasa.gov,nasa.gov,National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,179864.0,851994.0,,,,,,,,,,,,
@@ -4622,7 +4640,6 @@ nersc.gov,nersc.gov,Department of Energy,National Energy Research Scientific Com
 newt.nersc.gov,nersc.gov,Department of Energy,National Energy Research Scientific Computing Center,,,,,,,,,,,,,,
 portal.nersc.gov,nersc.gov,Department of Energy,National Energy Research Scientific Computing Center,,,,,,,,,,,,,,
 customprints.nga.gov,nga.gov,National Gallery of Art,,,,,,,,,TRUE,,amazonaws.com,,,,
-heald.nga.gov,nga.gov,National Gallery of Art,,,,,,,,,TRUE,,cloudflare.net,,,,TRUE
 libraryimage.nga.gov,nga.gov,National Gallery of Art,,,,,,,,,TRUE,,cloudflare.net,,,,
 login.libauth.nga.gov,nga.gov,National Gallery of Art,,,,,,,,,TRUE,,cloudflare.net,,,"[""\""password\"""",""type=\""password\""""]",
 rothko.nga.gov,nga.gov,National Gallery of Art,,,,,,,,,TRUE,,cloudflare.net,,,,TRUE
@@ -4640,6 +4657,7 @@ learnstage.nicic.gov,nicic.gov,Department of Justice,"Department of Justice, Nat
 nicic.gov,nicic.gov,Department of Justice,"Department of Justice, National Institute of Corrections",38705.0,77289.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 search.nicic.gov,nicic.gov,Department of Justice,"Department of Justice, National Institute of Corrections",23.0,114.0,,,,,TRUE,TRUE,TRUE,,,,,TRUE
 t4c.nicic.gov,nicic.gov,Department of Justice,"Department of Justice, National Institute of Corrections",4257.0,13575.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,TRUE
+ta.nicic.gov,nicic.gov,Department of Justice,"Department of Justice, National Institute of Corrections",137.0,290.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 tts.nicic.gov,nicic.gov,Department of Justice,"Department of Justice, National Institute of Corrections",67.0,156.0,,,,,TRUE,TRUE,TRUE,,,,,TRUE
 wf.nicic.gov,nicic.gov,Department of Justice,"Department of Justice, National Institute of Corrections",30.0,120.0,,,,,TRUE,TRUE,TRUE,,,,,TRUE
 nicsezcheckfbi.gov,nicsezcheckfbi.gov,Department of Justice,Federal Bureau of Investigation,,,,,,,,,,,,,,
@@ -4815,6 +4833,7 @@ fitbir.nih.gov,nih.gov,Department of Health and Human Services,National Institut
 fixit.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,,,,,,,,,,,,,,
 fmrif.nimh.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,1013.0,1309.0,,,,,TRUE,TRUE,,,,,,TRUE
 forms.niddk.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,15.0,41.0,,,,,,TRUE,TRUE,,,,,
+gap.tbportals.niaid.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,156.0,458.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 gbm-biodp.nci.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,92.0,114.0,,,,,TRUE,TRUE,,,,,,
 gbm-biodp-prod-sg.ha.nci.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,44.0,72.0,,,,,TRUE,TRUE,,,,,,
 gcgx.niaid.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,38.0,71.0,,,,,TRUE,TRUE,,niaidawsprod.net,,,,TRUE
@@ -4841,6 +4860,7 @@ hmddirectory.wip.nlm.nih.gov,nih.gov,Department of Health and Human Services,Nat
 hpc.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,23116.0,35060.0,,,,,TRUE,TRUE,,,,,,TRUE
 hpcwebapps.cit.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,1138.0,1174.0,,,,,TRUE,TRUE,,,,,,TRUE
 ice.ntp.niehs.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,10006.0,11860.0,,,,,,,,,,,,
+icite.od.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,186.0,225.0,,,,,,TRUE,,amazonaws.com,,,,
 icmr.nhlbi.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,,,,,,,TRUE,TRUE,,,,,,
 id.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,4556272.0,4741424.0,,,,,TRUE,TRUE,,,,,,TRUE
 id.wip.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,79.0,2300.0,,,,,TRUE,TRUE,,,,,,TRUE
@@ -4897,6 +4917,7 @@ megcore.nih.gov,nih.gov,Department of Health and Human Services,National Institu
 meshb.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,368730.0,770226.0,,,,,TRUE,TRUE,,,,,,TRUE
 meshb-prev.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,25362.0,62654.0,,,,,TRUE,TRUE,,,,,,TRUE
 meshb.wip.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,22557.0,23027.0,,,,,TRUE,TRUE,,,,,,TRUE
+meshondemand.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,45.0,516.0,,,,,TRUE,TRUE,,,,,,TRUE
 metabolomics-sig.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,124.0,169.0,,,,,TRUE,TRUE,,,,,,TRUE
 mipav.cit.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,666.0,1414.0,,,,,TRUE,TRUE,,,,,,
 mipav-prod.cit.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,51.0,63.0,,,,,TRUE,TRUE,,,,,,
@@ -4915,7 +4936,6 @@ nbdc-biobank.nida.nih.gov,nih.gov,Department of Health and Human Services,Nation
 ncats.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,45688.0,61662.0,,,,,TRUE,TRUE,,,Drupal,,,TRUE
 ncbiconfluence.ncbi.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,,,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
 ncbiinsights.ncbi.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,63604.0,96919.0,,,,,TRUE,TRUE,,,WordPress,auth.nih.gov,,TRUE
-ncbijira.ncbi.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,,,,,,,,,,,,,,TRUE
 ncbi.nlm.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,25124061.0,61218298.0,,,,,TRUE,TRUE,TRUE,,,account.ncbi.nlm.nih.gov,,TRUE
 nccih.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,512474.0,640654.0,,,,,TRUE,TRUE,TRUE,,,,,TRUE
 ncimvn.nci.nih.gov,nih.gov,Department of Health and Human Services,National Institutes of Health,66.0,76.0,,,,,TRUE,TRUE,,,,,,
@@ -5196,7 +5216,6 @@ nemo.nist.gov,nist.gov,Department of Commerce,National Institute of Standards an
 nestr.nist.gov,nist.gov,Department of Commerce,National Institute of Standards and Technology,,,,,,,,TRUE,,,,,,
 nextg.nist.gov,nist.gov,Department of Commerce,National Institute of Standards and Technology,,,,,,,,TRUE,,,,,"["">Sign In<""]",
 nigos.nist.gov,nist.gov,Department of Commerce,National Institute of Standards and Technology,732.0,1437.0,,,,,TRUE,TRUE,,,,,,
-nist.gov,nist.gov,Department of Commerce,National Institute of Standards and Technology,2782783.0,3525290.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 nlte.nist.gov,nist.gov,Department of Commerce,National Institute of Standards and Technology,7.0,9.0,,,,,,,,,,,,
 nvd.nist.gov,nist.gov,Department of Commerce,National Institute of Standards and Technology,60.0,60.0,,,,,,TRUE,TRUE,,,,,
 nvlpubs.nist.gov,nist.gov,Department of Commerce,National Institute of Standards and Technology,3570.0,3855.0,,,,,,TRUE,,,,,,
@@ -5259,6 +5278,7 @@ dercf.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,
 developer.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,6098.0,9846.0,,,,,TRUE,TRUE,,data.gov,,,,TRUE
 fleet-forum.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,,,,,,,,TRUE,,,,,"[""\""password\"""",""type=\""password\""""]",
 fleetredi.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,254.0,255.0,,,,,TRUE,TRUE,,,,,,
+forums.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,10216.0,23142.0,,,,,TRUE,TRUE,,,,,"[""\""password\"""",""type=\""password\""""]",TRUE
 hpxml.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,4459.0,5123.0,,,,,TRUE,TRUE,,awsglobalaccelerator.com,,,,TRUE
 htem.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,,,,,,,,TRUE,,cloudfront.net,,,,
 hvacresourcemap.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,744.0,1185.0,,,,,TRUE,TRUE,,cloudfront.net,,,,TRUE
@@ -5276,7 +5296,6 @@ search4.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laborator
 small-business.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,240.0,607.0,,,,,TRUE,TRUE,,awsglobalaccelerator.com,Drupal,,,TRUE
 step1.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,43.0,174.0,,,,,TRUE,TRUE,,,,,,
 sws.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,3912.0,9499.0,,,,,TRUE,TRUE,,awsglobalaccelerator.com,Drupal,,,TRUE
-tpl.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,83.0,184.0,,,,,TRUE,TRUE,,awsglobalaccelerator.com,,,,
 windwatts.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,256.0,2244.0,,,,,TRUE,TRUE,,awsglobalaccelerator.com,,,,TRUE
 wrdb.nlr.gov,nlr.gov,Department of Energy,National Renewable Energy Laboratory,1046.0,2100.0,,,,,TRUE,TRUE,,awsglobalaccelerator.com,,,,
 aws.nmb.gov,nmb.gov,National Mediation Board,,,,,,,,,TRUE,,akamaitechnologies.com,,,"[""\""password\"""",""Forgot your Password?"",""type=\""password\""""]",
@@ -5298,7 +5317,6 @@ app.coastalscience.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and
 apps-afsc.fisheries.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,1375.0,2187.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 apps.arl.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,,,,,,,
 apps-garfo.fisheries.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,13310.0,29316.0,,,,,TRUE,TRUE,,edgekey.net,,,"[""Create Account""]",
-apps.glerl.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,69563.0,70343.0,,,,,,TRUE,TRUE,,,,,
 apps.nmfs.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,1287.0,4919.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 apps.nssl.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,3763.0,5181.0,,,,True,TRUE,TRUE,TRUE,,,,,TRUE
 arboretum.atdd.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,59.0,67.0,,,,,TRUE,TRUE,,,,,,
@@ -5356,7 +5374,6 @@ csl.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Ad
 cwcaribbean.aoml.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,3859.0,4363.0,,,,,TRUE,TRUE,,,,,,
 cwcgom.aoml.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,7102.0,12301.0,,,,,,TRUE,,,,,,
 dadds-dcs.data.nesdis.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,22655.0,81308.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
-darrp.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,14411.0,21894.0,,,,,TRUE,TRUE,,amazonaws.com,,,"[""\""password\""""]",TRUE
 data1.gfdl.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,421.0,1319.0,,,,,TRUE,TRUE,,,,,,TRUE
 data7.erh.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
 data.class.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,True,TRUE,,,,,,,TRUE
@@ -5377,7 +5394,7 @@ eastcoast.coastwatch.noaa.gov,noaa.gov,Department of Commerce,National Oceanic a
 ecofoci.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,2559.0,9397.0,,,,,TRUE,TRUE,,,Drupal,,,TRUE
 ecowatch.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,9835.0,12667.0,,,,,TRUE,TRUE,,,Drupal,,,
 emc.ncep.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,20964.0,64386.0,,,,True,TRUE,TRUE,,,,,,TRUE
-encdirect.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,1.0,1.0,,,,,,TRUE,,,,,,TRUE
+encdirect.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,1.0,1.0,,,,,,TRUE,,,,,,
 epic.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 erav-c.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,,,,,,"[""\""password\""""]",
 erav-e.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,,,,,,"[""\""password\""""]",
@@ -5391,8 +5408,8 @@ exemptedhmspermits.fisheries.noaa.gov,noaa.gov,Department of Commerce,National O
 farallones.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,6765.0,11176.0,,,,True,TRUE,TRUE,,azure.com,,,,TRUE
 ferret.pmel.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,3894.0,4394.0,,,,,TRUE,TRUE,TRUE,,,,,
 fieldterminal.nesdis.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,236.0,244.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,,,,
+fisheries.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,1022486.0,1441292.0,,,,,TRUE,TRUE,,akamaitechnologies.com,Drupal,,,TRUE
 fisheriespermits.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,14710.0,33874.0,,,,True,TRUE,TRUE,,edgekey.net,,,"[""\""password\"""",""type=\""password\""""]",TRUE
-floatplan.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,1644.0,2770.0,,,,,TRUE,TRUE,,edgekey.net,,,"[""\""password\"""",""type=\""password\""""]",
 floats.pmel.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,2000.0,2357.0,,,,,TRUE,TRUE,,,Drupal,,,TRUE
 floridakeys.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,15072.0,24614.0,,,,True,TRUE,TRUE,,azure.com,,,,TRUE
 flowergarden.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,10922.0,19076.0,,,,True,TRUE,TRUE,,azure.com,,,,TRUE
@@ -5440,7 +5457,6 @@ irisqa.ncep.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmosp
 itsm.rdhpcs.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
 joinnoaacorps.omao.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,TRUE,,azurewebsites.us,,,"[""\""password\"""",""Create Account"",""Forgot your Password?"",""type=\""password\""""]",
 lamp.mdl.nws.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,True,,TRUE,,,,,,TRUE
-library.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,16246.0,24803.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
 library.oarcloud.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,TRUE,,cloudfront.net,,,,
 login.diver.orr.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,,,amazonaws.com,,,"[""\""password\"""",""type=\""password\""""]",
 logstash.psl.noaa.gov,noaa.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,,,,,,,
@@ -5615,7 +5631,6 @@ iucrc.nsf.gov,nsf.gov,National Science Foundation,,4851.0,6726.0,TRUE,TRUE,,True
 ncsesdata.nsf.gov,nsf.gov,National Science Foundation,,19815.0,29069.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
 ncses.nsf.gov,nsf.gov,National Science Foundation,,72524.0,109229.0,,,,,TRUE,TRUE,,,,,,TRUE
 nsf.gov,nsf.gov,National Science Foundation,,1524389.0,2452967.0,,,,True,TRUE,TRUE,TRUE,,Drupal,,,TRUE
-oig.nsf.gov,nsf.gov,National Science Foundation,,,,,,,,,,,,,,,
 par.nsf.gov,nsf.gov,National Science Foundation,,2487973.0,2494844.0,,,,,TRUE,TRUE,,,,,,TRUE
 seedfund.nsf.gov,nsf.gov,National Science Foundation,,114572.0,207330.0,TRUE,TRUE,,True,TRUE,TRUE,,cloud.gov,cloud.gov Pages,,,TRUE
 suitability.nsf.gov,nsf.gov,National Science Foundation,,,,,,,,,,,cloudfront.net,,,,
@@ -5826,8 +5841,6 @@ emarf.onrr.gov,onrr.gov,Department of the Interior,Minerals Management Service,,
 mrmss.onrr.gov,onrr.gov,Department of the Interior,Minerals Management Service,,,,,,,,,,,,,,
 onrr.gov,onrr.gov,Department of the Interior,Minerals Management Service,33363.0,49685.0,,,,,TRUE,TRUE,,cloudfront.net,,,,
 opa.mil,opa.mil,Department of Defense,,,,,,,,,TRUE,,,,,"["">Sign In<""]",TRUE
-openworld.gov,openworld.gov,Open World Leadership Center,,,,,,,,,TRUE,,awsglobalaccelerator.com,,,,TRUE
-carrier.opm.gov,opm.gov,Office of Personnel Management,,1427.0,3988.0,,,,,TRUE,TRUE,TRUE,azurefd.net,,,,
 cedar.opm.gov,opm.gov,Office of Personnel Management,,,,,,,,,TRUE,TRUE,edgekey.net,,,,TRUE
 certdwtst.opm.gov,opm.gov,Office of Personnel Management,,,,,,,,,,,edgekey.net,,,,
 certeopf.opm.gov,opm.gov,Office of Personnel Management,,,,,,,,,,,edgekey.net,,,,
@@ -5890,7 +5903,6 @@ dnc2s.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,147.0
 docs.excl.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,TRUE,,,,,,TRUE
 docs.olcf.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,TRUE,,,,,,TRUE
 doe-humangenomeproject.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,41566.0,110039.0,,,,,TRUE,TRUE,,,WordPress,,,
-doi.ccs.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,TRUE,,,Drupal,,,TRUE
 e3sm.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,TRUE,,,,,,TRUE
 eii.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,129.0,206.0,,,,,TRUE,TRUE,,,WordPress,,,
 elist.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,,,,,,,
@@ -5999,7 +6011,7 @@ visualization.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laborato
 wa-ct.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,,,,,,,
 wade.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,708.0,767.0,,,,,TRUE,TRUE,,,WordPress,,,TRUE
 walkerbranch.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,1607.0,2551.0,,,,,TRUE,TRUE,,,WordPress,,,TRUE
-wa-new.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,,,,,,,
+wa-mn.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,,,,,,,
 wa-tn.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,,,,,,,
 wa-ut.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,,,,,,,,,,,,,,
 weatherization.ornl.gov,ornl.gov,Department of Energy,Oak Ridge National Laboratory,2060.0,3346.0,,,,,TRUE,TRUE,,,WordPress,,,TRUE
@@ -6123,7 +6135,6 @@ dami.army.pentagon.mil,pentagon.mil,Department of Defense,,,,,,,,,,,,,,,TRUE
 data.permits.performance.gov,performance.gov,General Services Administration,Federal Acquisition Service,642.0,1928.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,,,"[""\""password\"""","">Sign In<""]",TRUE
 performance.gov,performance.gov,General Services Administration,Federal Acquisition Service,10489.0,13789.0,,TRUE,,,,TRUE,,,cloud.gov Pages,,,
 permitting.gov,permitting.gov,Federal Permitting Improvement Council,,12635.0,17057.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,Drupal,,,TRUE
-phe.gov,phe.gov,Department of Health and Human Services,"Assistant Secretary for Preparedness and Response, Office of the Secretary",,,,,,,,,,amazonaws.com,,,,
 awseg.dmz.pitc.gov,pitc.gov,Executive Office of the President,,,,,,,,,,,,,,,
 pmf.gov,pmf.gov,Office of Personnel Management,,,,,,,,,TRUE,,akamaitechnologies.com,,,,TRUE
 apology.pnl.gov,pnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,,,,,,,
@@ -6139,6 +6150,7 @@ speedtest2.pnl.gov,pnl.gov,Department of Energy,Pacific Northwest National Labor
 wsf3ram.pnl.gov,pnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,TRUE,,,,,"[""\""password\"""",""type=\""password\""""]",
 aram-pilot.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,,,,,,,
 atmospheredatahub.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,50.0,98.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
+basc.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,1.0,1.0,,,,,,TRUE,TRUE,,Drupal,,,TRUE
 bplat.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,,,,,,,
 casarepo.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,,,,,,,
 cmvista.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,82.0,277.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
@@ -6163,10 +6175,12 @@ neoflow.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Labora
 nsddportal.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,,,,,,,
 nsddsvfgapp.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,37.0,109.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,,,,
 nsddte.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,,,,,,,
+orslearn.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,227.0,378.0,,,,,TRUE,TRUE,,,Drupal,,"[""\""password\"""",""type=\""password\""""]",
 orsportal.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,550.0,1442.0,,,,,TRUE,TRUE,,,,,,
 raft-model.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,131.0,217.0,,,,,TRUE,TRUE,TRUE,github.io,,,,
 rcdemo.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,,,,,,,
 redirect.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,,,,,,,
+reside.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,12.0,95.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
 sc-data.emsl.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,,,,,,,,TRUE,,,,,,
 sc.emsl.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,990.0,4506.0,,,,,TRUE,TRUE,,,,,,
 socrates.pnnl.gov,pnnl.gov,Department of Energy,Pacific Northwest National Laboratory,554.0,1481.0,,,,,TRUE,TRUE,,amazonaws.com,,,,
@@ -6259,18 +6273,17 @@ info.nsumhss.samhsa.gov,samhsa.gov,Department of Health and Human Services,Subst
 ncsacw.samhsa.gov,samhsa.gov,Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,,,,,,,,,,amazonaws.com,,,,
 nsumhss.samhsa.gov,samhsa.gov,Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,,,,,,,,,,,,,"[""\""password\"""",""Forgot your Password?"",""type=\""password\""""]",
 snacregister.samhsa.gov,samhsa.gov,Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,,,,,,,,TRUE,,,,,,
+spars.samhsa.gov,samhsa.gov,Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,,,,,,,,TRUE,,,Drupal,,,TRUE
 spars-signin.samhsa.gov,samhsa.gov,Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,,,,,,,,TRUE,,amazonaws.com,,,"[""\""password\"""",""showpassword""]",
-autonomy.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,335.0,1150.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
+autonomy.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,335.0,1150.0,,,,,,,,,,,,
 banyan.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,129.0,181.0,,,,,,,,,,,,
 casa.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,237.0,1129.0,,,,,,,,,,,,
 charon.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,358.0,1241.0,,,,,,,,,,,,
-clean-air.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,262.0,600.0,,,,,TRUE,TRUE,,,,,,TRUE
 crf.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,4012.0,7047.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
 daas.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,,,,,,,
 dakota.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,2348.0,4393.0,,,,,,,,,,,,
 dante.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,82.0,96.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
-energy.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,19433.0,25250.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
-far-qc.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,101.0,900.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
+far-qc.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,101.0,900.0,,,,,,,,,,,,
 far-qu.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,52.0,112.0,,,,,,,,,,,,
 fuelcell.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,,,,,,,
 getscot.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,58.0,576.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
@@ -6279,8 +6292,10 @@ hr.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,54344
 icet.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,,,,,,,
 ifsaconf.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,,,,,,,
 infoexchange.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,,,,,,"[""\""password\"""","">Sign In<"",""type=\""password\""""]",
-jastoolbox.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,2912.0,6263.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
+jastoolbox.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,2912.0,6263.0,,,,,,,,,,,,
+ktf.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,257.0,424.0,,,,,,,,,,,,
 lammps.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,8.0,8.0,,,,,,,,,,,,
+ldesconsortium.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,390.0,503.0,,,,,,,,,,,,
 ldes-tool.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,TRUE,,azurewebsites.net,,,,
 lsimaging.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,2287.0,2458.0,,,,,TRUE,TRUE,,,,,,
 maccs.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,771.0,1947.0,,,,,TRUE,TRUE,,,,,,
@@ -6295,6 +6310,7 @@ pgradsmobile.sandia.gov,sandia.gov,Department of Energy,Sandia National Laborato
 pizza.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,,,,,,,
 powerapi.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,78.0,609.0,,,,,,,,,,,,
 prastandards.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,208.0,225.0,,,,,,,,,,,,
+proof.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,78.0,92.0,,,,,,,,,,,,
 pvpmc.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,8542.0,11881.0,,,,,,,,,,,,
 qpl.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,578.0,745.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
 sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,2094159.0,2279851.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
@@ -6302,11 +6318,11 @@ sgtt.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,
 sparta.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,,,,,,,
 tours.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,,,,,,,,,,,,,,
 tracktable.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,521.0,2328.0,,,,,,,,,,,,
+ttr.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,1523.0,2247.0,,,,,,,,,,,,
 voroclust.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,61.0,91.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
 xraise.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,108.0,244.0,,,,,TRUE,TRUE,,azurecontainerapps.io,,,,
 xraytoolkit.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,1710.0,6459.0,,,,,TRUE,TRUE,,,,,,
 xtk-recon.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,529.0,15144.0,,,,,TRUE,TRUE,,,,,,
-xyce.sandia.gov,sandia.gov,Department of Energy,Sandia National Laboratories,2273.0,4621.0,,,,True,TRUE,TRUE,,,WordPress,,,TRUE
 savingsbond.gov,savingsbond.gov,Department of the Treasury,Bureau of the Fiscal Service,5835.0,13804.0,,,,True,TRUE,TRUE,,,,id.me,,TRUE
 savingsbondwizard.gov,savingsbondwizard.gov,Department of the Treasury,Bureau of the Fiscal Service,3155.0,4763.0,,,,True,TRUE,TRUE,,,,id.me,,TRUE
 appeals.sba.gov,sba.gov,Small Business Administration,,,,,,,,,TRUE,,cloudfront.net,,,,
@@ -6474,6 +6490,7 @@ salesforce.trade.gov,trade.gov,Department of Commerce,International Trade Admini
 steel.trade.gov,trade.gov,Department of Commerce,International Trade Administration,20.0,20.0,,,,,TRUE,TRUE,,amazonaws.com,,,,TRUE
 trade.gov,trade.gov,Department of Commerce,International Trade Administration,1284476.0,2013623.0,,,,,TRUE,TRUE,,amazonaws.com,Drupal,,,TRUE
 trainingproviderresults.gov,trainingproviderresults.gov,Department of Labor,,2403.0,2989.0,,,,,TRUE,TRUE,,akamaitechnologies.com,,,,TRUE
+data.transportation.gov,transportation.gov,Department of Transportation,U.S. Department of Transportation,56000.0,271561.0,,,,,TRUE,TRUE,TRUE,amazonaws.com,,,"[""\""password\"""","">Sign In<""]",TRUE
 devpki.treas.gov,treas.gov,Department of the Treasury,Department of the Treasury - DO,63.0,218.0,,,,,TRUE,TRUE,TRUE,,,,,
 devwc.treas.gov,treas.gov,Department of the Treasury,Department of the Treasury - DO,,,,,,,,,,,,,,
 occ.treas.gov,treas.gov,Department of the Treasury,Department of the Treasury - DO,105855.0,165615.0,,,,,TRUE,TRUE,,,Percussion,,,TRUE
@@ -6559,7 +6576,7 @@ acquisitions.usajobs.gov,usajobs.gov,Office of Personnel Management,,3208.0,1279
 actuary.usajobs.gov,usajobs.gov,Office of Personnel Management,,1057.0,1584.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 afmccareers.usajobs.gov,usajobs.gov,Office of Personnel Management,,920.0,3172.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 agencyportal.usajobs.gov,usajobs.gov,Office of Personnel Management,,11303.0,19665.0,,,,,TRUE,TRUE,TRUE,edgekey.net,,,"["">Sign In<""]",
-airforce.usajobs.gov,usajobs.gov,Office of Personnel Management,,5248.0,14228.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
+airforce.usajobs.gov,usajobs.gov,Office of Personnel Management,,5248.0,14228.0,,,,,,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 ai.usajobs.gov,usajobs.gov,Office of Personnel Management,,3401.0,6947.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 ams.usajobs.gov,usajobs.gov,Office of Personnel Management,,4971.0,8147.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 aphis.usajobs.gov,usajobs.gov,Office of Personnel Management,,244.0,474.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
@@ -6572,7 +6589,7 @@ arpa-h-careers.usajobs.gov,usajobs.gov,Office of Personnel Management,,435.0,663
 arscareers.usajobs.gov,usajobs.gov,Office of Personnel Management,,1652.0,3188.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 atec.usajobs.gov,usajobs.gov,Office of Personnel Management,,12.0,15.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 atf.usajobs.gov,usajobs.gov,Office of Personnel Management,,1313.0,2563.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
-attorney.usajobs.gov,usajobs.gov,Office of Personnel Management,,2565.0,8709.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
+attorney.usajobs.gov,usajobs.gov,Office of Personnel Management,,2565.0,8709.0,,,,,,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 auditing.usajobs.gov,usajobs.gov,Office of Personnel Management,,3495.0,8802.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 bamc.usajobs.gov,usajobs.gov,Office of Personnel Management,,608.0,1597.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 bep.usajobs.gov,usajobs.gov,Office of Personnel Management,,214.0,381.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
@@ -6585,7 +6602,7 @@ cbp.usajobs.gov,usajobs.gov,Office of Personnel Management,,3386.0,7301.0,,,,,TR
 cdc-ncipc.usajobs.gov,usajobs.gov,Office of Personnel Management,,16.0,16.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 cdc.usajobs.gov,usajobs.gov,Office of Personnel Management,,2675.0,7136.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 cfpb.usajobs.gov,usajobs.gov,Office of Personnel Management,,75.0,154.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
-chemistry.usajobs.gov,usajobs.gov,Office of Personnel Management,,2561.0,6712.0,,,,,,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
+chemistry.usajobs.gov,usajobs.gov,Office of Personnel Management,,2561.0,6712.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 civiliancoastguardcareers.usajobs.gov,usajobs.gov,Office of Personnel Management,,5336.0,18355.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 civil.usajobs.gov,usajobs.gov,Office of Personnel Management,,1909.0,3978.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 cmsi.usajobs.gov,usajobs.gov,Office of Personnel Management,,4286.0,9500.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
@@ -6645,7 +6662,6 @@ fbi.usajobs.gov,usajobs.gov,Office of Personnel Management,,7079.0,16056.0,,,,,T
 fda.usajobs.gov,usajobs.gov,Office of Personnel Management,,1568.0,2979.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 fdic.usajobs.gov,usajobs.gov,Office of Personnel Management,,820.0,1202.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 femadisasterworkforce.usajobs.gov,usajobs.gov,Office of Personnel Management,,44.0,114.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
-femareservist.usajobs.gov,usajobs.gov,Office of Personnel Management,,94.0,226.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 fhfa.usajobs.gov,usajobs.gov,Office of Personnel Management,,43.0,111.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 financeearlycareer.usajobs.gov,usajobs.gov,Office of Personnel Management,,338.0,932.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 fiscalservice.usajobs.gov,usajobs.gov,Office of Personnel Management,,3879.0,5944.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
@@ -6952,6 +6968,7 @@ acms.aphis.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,,,,,
 acsl.ars.usda.gov,usda.gov,Department of Agriculture,,,,,,,True,,TRUE,TRUE,,,,,TRUE
 agdatacommons.nal.usda.gov,usda.gov,Department of Agriculture,,10781.0,20839.0,,,,,,TRUE,,amazonaws.com,,,,TRUE
 aginsights.nass.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,,,,,
+aglab.ars.usda.gov,usda.gov,Department of Agriculture,,13652.0,19498.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 aglearn.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,"["">Sign In<""]",
 agresearchmag.ars.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,,,,,TRUE
 agrin.ars.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,,,,,
@@ -6994,6 +7011,7 @@ ers.usda.gov,usda.gov,Department of Agriculture,,536078.0,697157.0,,,,,TRUE,TRUE
 esmis.nal.usda.gov,usda.gov,Department of Agriculture,,208220.0,218164.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 farmtoschoolcensus.fna.usda.gov,usda.gov,Department of Agriculture,,1751.0,2421.0,,,,,TRUE,TRUE,TRUE,edgekey.net,Drupal,,,
 fdc.nal.usda.gov,usda.gov,Department of Agriculture,,3798760.0,5425325.0,,,,,TRUE,TRUE,TRUE,,,,,TRUE
+fedsfeedfamilies.ocio.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,amazonaws.com,,,,
 fgisonline.ams.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,
 foodbuyingguide.fns.usda.gov,usda.gov,Department of Agriculture,,23556.0,67841.0,,,,,TRUE,TRUE,TRUE,,,,"[""Create Account""]",
 foodcomplaint.fsis.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,
@@ -7005,10 +7023,10 @@ fs360.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,cloudfront.net,,
 fsa.prod.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,
 fsa.usda.gov,usda.gov,Department of Agriculture,,334109.0,621391.0,,,,True,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 fsistraining.fsis.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,edgekey.net,,,"[""\""userid\""""]",TRUE
-fs.usda.gov,usda.gov,Department of Agriculture,,3002334.0,4972089.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 fungi.ars.usda.gov,usda.gov,Department of Agriculture,,3181.0,2951.0,,,,,TRUE,TRUE,,,,,,
 gain.fas.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,TRUE,,,,,
 gdg.sc.egov.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,
+geodata.nal.usda.gov,usda.gov,Department of Agriculture,,355.0,4210.0,,,,,TRUE,TRUE,TRUE,,,,,
 help.nfc.usda.gov,usda.gov,Department of Agriculture,,47493.0,90361.0,,,,True,TRUE,TRUE,,,,,,TRUE
 hemp.ams.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,
 i5k.nal.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,TRUE,,Drupal,,,TRUE
@@ -7020,7 +7038,6 @@ lat.fpac.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,TRUE,amazonaws
 lessons.fs2c.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,TRUE,amazonaws.com,Drupal,,,TRUE
 lod.nal.usda.gov,usda.gov,Department of Agriculture,,1727197.0,1803260.0,,,,,TRUE,TRUE,,,,,,TRUE
 lrftool.sc.egov.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,TRUE
-ltar.ars.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,,WordPress,,,TRUE
 lyris.nifa.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,"[""\""password\"""",""type=\""password\""""]",
 marsapidev.ams.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,
 nal.usda.gov,usda.gov,Department of Agriculture,,517884.0,678439.0,,,,True,TRUE,TRUE,TRUE,,Drupal,,,TRUE
@@ -7028,6 +7045,7 @@ nareeeab.ree.usda.gov,usda.gov,Department of Agriculture,,3264.0,4694.0,,,,True,
 nass.usda.gov,usda.gov,Department of Agriculture,,120777.0,238307.0,,,,True,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 nfat.sc.egov.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,TRUE
 nfc.usda.gov,usda.gov,Department of Agriculture,,170854.0,284677.0,,,,True,TRUE,TRUE,,,,,,TRUE
+nfs.fs2c.usda.gov,usda.gov,Department of Agriculture,,3615.0,19361.0,,,,,TRUE,TRUE,TRUE,azurefd.us,Drupal,,,TRUE
 nrcspad.sc.egov.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,
 nrcs.prod.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,
 nrs.nifa.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,,,,,
@@ -7058,6 +7076,7 @@ prs.nifa.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,TRUE,,,,,"[""\""pas
 pstrainingtracker.fns.usda.gov,usda.gov,Department of Agriculture,,2827.0,4612.0,,,TRUE,,TRUE,TRUE,TRUE,,,login.gov,"[""Create Account""]",
 pubfs-rma.fpac.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,
 public.rma.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,
+pvpo.ams.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,
 rdmfhrentals.sc.egov.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,TRUE
 ree.usda.gov,usda.gov,Department of Agriculture,,978.0,1159.0,,,,True,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 release.nass.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,TRUE,azurefd.us,,,,
@@ -7068,7 +7087,6 @@ scientificdiscoveries.ars.usda.gov,usda.gov,Department of Agriculture,,26208.0,3
 scinet.usda.gov,usda.gov,Department of Agriculture,,8163.0,14556.0,,,,True,TRUE,TRUE,TRUE,github.com,,,,TRUE
 sdmdataaccess.nrcs.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,TRUE
 sdmdataaccess.sc.egov.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,TRUE
-sd-prod.ars.usda.gov,usda.gov,Department of Agriculture,,253.0,287.0,,,,,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 search.nal.usda.gov,usda.gov,Department of Agriculture,,52381.0,98986.0,,,,,,TRUE,,,,,,
 securefoia.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,,,,,
 service-portal.ocio.edc.usda.gov,usda.gov,Department of Agriculture,,,,,,,,,,,amazonaws.com,,,,
@@ -7125,6 +7143,7 @@ techfarhub.usds.gov,usds.gov,Executive Office of the President,Department of Gov
 usds.gov,usds.gov,Executive Office of the President,Department of Government Efficiency,5376.0,7413.0,,,,,TRUE,TRUE,TRUE,github.com,,,,
 ae.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,92502.0,159698.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 af.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,4347.0,6836.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
+al.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,21575.0,37273.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 am.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,16488.0,27609.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 ao.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,19247.0,34532.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 ar.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,96273.0,161828.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
@@ -7150,6 +7169,7 @@ bz.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affai
 ca.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,167694.0,261272.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 cd.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,24347.0,36116.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 cf.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,1508.0,2829.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
+cg.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,3605.0,9738.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 ci.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,9673.0,15269.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 cl.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,32315.0,48491.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 cm.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,16793.0,26113.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
@@ -7263,6 +7283,7 @@ sk.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affai
 sl.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,4213.0,7690.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 sn.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,13040.0,21589.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 so.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,3514.0,5602.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
+sr.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,7808.0,10777.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 ss.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,5061.0,8221.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 sv.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,59060.0,82320.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
 sy.usembassy.gov,usembassy.gov,Department of State,Bureau of Global Public Affairs,2861.0,4860.0,,,,True,TRUE,TRUE,TRUE,cloudfront.net,WordPress,,,TRUE
@@ -7318,7 +7339,6 @@ fdp.astrogeology.usgs.gov,usgs.gov,Department of the Interior,United States Geol
 fort.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,,,,,,,,,TRUE,cloudflare.net,,,,
 geonarrative.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,1643.0,1771.0,,,,,,,,cloudflare.net,,,,
 geo-nsdi.er.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,2310.0,7164.0,,,,,TRUE,TRUE,,cloudflare.net,,,,TRUE
-gis1.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,204.0,246.0,,,,,TRUE,TRUE,TRUE,cloudflare.net,,,,
 gis-beta.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,122.0,165.0,,,,,TRUE,TRUE,TRUE,cloudflare.net,,,,
 gis.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,708.0,755.0,,,,,TRUE,TRUE,TRUE,cloudflare.net,,,,
 glovis-cloud.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,481.0,682.0,,,,,TRUE,TRUE,TRUE,cloudfront.net,,,,
@@ -7358,7 +7378,6 @@ qsb.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey
 rconnect.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,3656.0,3925.0,,,,,,,,cloudflare.net,,,,
 rockyweb.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,16433.0,26728.0,,,,,TRUE,TRUE,,,,,,
 sicarius.wr.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,76.0,125.0,,,,,TRUE,TRUE,,,,,,TRUE
-siren.fort.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,1440.0,2450.0,,,,,TRUE,TRUE,TRUE,cloudflare.net,,,,
 stac.astrogeology.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,905.0,6421.0,,,,,TRUE,TRUE,TRUE,cloudfront.net,,,,TRUE
 stellwagen.er.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,150.0,183.0,,,,,TRUE,TRUE,,cloudflare.net,,,,TRUE
 stn.wim.usgs.gov,usgs.gov,Department of the Interior,United States Geological Survey,,,,,,,TRUE,TRUE,,cloudflare.net,,,,TRUE
@@ -7416,7 +7435,6 @@ cat-verified.usps.com,usps.com,,,,,,,,,,TRUE,,edgekey.net,,,,
 cfo.usps.com,usps.com,,,77440.0,1263904.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 eddm.usps.com,usps.com,,,158034.0,361333.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 emailus.usps.com,usps.com,,,266773.0,362784.0,,,,,,TRUE,,akamaitechnologies.com,,,,
-es-store.usps.com,usps.com,,,19014.0,51572.0,,,,,TRUE,TRUE,,edgekey.net,,,,TRUE
 es.usps.com,usps.com,,,163918.0,234124.0,,,,,TRUE,TRUE,,edgekey.net,,,"["">Sign In<""]",TRUE
 facts.usps.com,usps.com,,,,,,,,,,TRUE,,,WordPress,,,TRUE
 faq.usps.com,usps.com,,,4383633.0,7204611.0,,,,,TRUE,TRUE,,akamaitechnologies.com,,,,
@@ -7426,6 +7444,7 @@ gateway-cat.usps.com,usps.com,,,,,,,,,,TRUE,,edgekey.net,,,,
 gateway.usps.com,usps.com,,,755682.0,1952402.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 ivs-sign.usps.com,usps.com,,,114272.0,223460.0,,,,,,,,edgekey.net,,,,
 media.usps.com,usps.com,,,,,,,,,,TRUE,,,WordPress,,"["">Sign In<""]",TRUE
+moversguide.usps.com,usps.com,,,,,,,,,,TRUE,,edgekey.net,,,,
 news.usps.com,usps.com,,,,,,,,,,TRUE,,,WordPress,,,TRUE
 pe.usps.com,usps.com,,,646846.0,1026650.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 postalpro.usps.com,usps.com,,,202658.0,346892.0,,,,,TRUE,TRUE,,edgekey.net,Drupal,,,TRUE
@@ -7445,7 +7464,6 @@ coaa.usps.gov,usps.gov,United States Postal Service,,,,,,,,,,,edgekey.net,,,,
 elra-ext.usps.gov,usps.gov,United States Postal Service,,,,,,,,,,,edgekey.net,,,,
 epf-cat.usps.gov,usps.gov,United States Postal Service,,,,,,,,,TRUE,,edgekey.net,,,,
 epfup-cat.usps.gov,usps.gov,United States Postal Service,,,,,,,,,,,edgekey.net,,,,
-epfup.usps.gov,usps.gov,United States Postal Service,,,,,,,,,,,edgekey.net,,,,
 epf.usps.gov,usps.gov,United States Postal Service,,,,,,,,,TRUE,,edgekey.net,,,,
 epfws-cat.usps.gov,usps.gov,United States Postal Service,,,,,,,,,,,edgekey.net,,,,
 epfws.usps.gov,usps.gov,United States Postal Service,,,,,,,,,,,edgekey.net,,,,
@@ -7524,6 +7542,7 @@ citrixaccesstest.va.gov,va.gov,Department of Veterans Affairs,"Office of Informa
 citrixaccess.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,,,,,,,
 citrixaccesswest.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,,,,,,,TRUE
 cmc3.research.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",824.0,1617.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
+coderepo.mobilehealth.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,,,,,,,
 connectedcare.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",5358.0,12355.0,,,,,,TRUE,,,,,,
 crowd.mobilehealth.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,,,,,,,
 cshiip.research.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",962.0,1548.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
@@ -7547,7 +7566,7 @@ hcsc.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Tec
 healthquality.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",46123.0,65116.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 herc.research.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",4180.0,5260.0,,,,True,,TRUE,,,,,,TRUE
 hiv.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",12431.0,20793.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
-houston.hsrd.research.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",2388.0,4441.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
+houston.hsrd.research.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",2388.0,4441.0,,,,,,,,,,,,
 hsrd.research.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",30045.0,38279.0,,,,True,,TRUE,,,,,,TRUE
 innovation.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",6580.0,12097.0,,,,,TRUE,TRUE,TRUE,,,,,TRUE
 issues.mobilehealth.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,,,,,,,TRUE
@@ -7578,10 +7597,12 @@ prevention.va.gov,va.gov,Department of Veterans Affairs,"Office of Information a
 productionchat.vrm.vba.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,,,,,,,
 prosthetics.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",30550.0,41341.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 ptsd.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",293378.0,406072.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
+publichealth.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",136736.0,241432.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 rehab.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",17872.0,23177.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 research.iowa-city.med.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",1737.0,2661.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 ruralhealth.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",5353.0,7557.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 sci.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",1766.0,2619.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
+seattledenvercoin.research.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",1558.0,3788.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 seattle.eric.research.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",1168.0,2323.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 seps.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,,,,,,,
 socialwork.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",13989.0,20783.0,,,,,,,,,,,,
@@ -7614,6 +7635,7 @@ wiki.mobilehealth.va.gov,va.gov,Department of Veterans Affairs,"Office of Inform
 win.mdm.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,,,,,,,
 womenshealth.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",13398.0,20128.0,,,,,TRUE,TRUE,,,,secureauth,,TRUE
 wpadmin.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,TRUE,,,WordPress,,"[""showpassword""]",
+yourit.va.gov,va.gov,Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",,,,,,,,TRUE,,,,,"[""\""password\"""",""type=\""password\""""]",
 vaoig.gov,vaoig.gov,Department of Veterans Affairs,Inspector General,,,,,,,,TRUE,,,Drupal,,,TRUE
 vcf.gov,vcf.gov,Department of Justice,,215072.0,102094.0,,,,True,TRUE,TRUE,TRUE,,Drupal,,,TRUE
 editorials.voa.gov,voa.gov,United States Agency for Global Media,VOA,,,,,,,,TRUE,,edgekey.net,,,,TRUE
@@ -7627,10 +7649,12 @@ airquality.weather.gov,weather.gov,Department of Commerce,National Oceanic and A
 beta.weather.gov,weather.gov,Department of Commerce,National Oceanic and Atmospheric Administration,27694.0,50404.0,TRUE,,,,TRUE,TRUE,TRUE,cloud.gov,,,,
 ocean.weather.gov,weather.gov,Department of Commerce,National Oceanic and Atmospheric Administration,361.0,623.0,,,,True,TRUE,TRUE,,,,,,TRUE
 ra4-gifs.weather.gov,weather.gov,Department of Commerce,National Oceanic and Atmospheric Administration,,,,,,,,,,edgekey.net,,,,
+radar.weather.gov,weather.gov,Department of Commerce,National Oceanic and Atmospheric Administration,11106008.0,53641671.0,,,,True,TRUE,TRUE,,edgekey.net,,,,TRUE
 spot.weather.gov,weather.gov,Department of Commerce,National Oceanic and Atmospheric Administration,21178.0,45622.0,,,,,TRUE,TRUE,,edgekey.net,,,,
 training.weather.gov,weather.gov,Department of Commerce,National Oceanic and Atmospheric Administration,60994.0,68306.0,,,,True,TRUE,TRUE,,cloudfront.net,,,,TRUE
 weather.gov,weather.gov,Department of Commerce,National Oceanic and Atmospheric Administration,22057834.0,41264255.0,,,,True,TRUE,TRUE,,akamaitechnologies.com,,,,TRUE
 webharvest.gov,webharvest.gov,National Archives and Records Administration,,79885.0,82699.0,,,,,TRUE,TRUE,,,,,,
+whatcanyoudocampaign.gov,whatcanyoudocampaign.gov,Department of Labor,,,,,,,,,TRUE,TRUE,amazonaws.com,Drupal,,,TRUE
 whistleblower.gov,whistleblower.gov,Commodity Futures Trading Commission,,6607.0,9192.0,,,,,TRUE,TRUE,,,Drupal,,,
 archive.whitehouseconferenceonaging.gov,whitehouseconferenceonaging.gov,Department of Health and Human Services,Administration for Community Living,,,,,,,,,,,,,,
 whitehouseconferenceonaging.gov,whitehouseconferenceonaging.gov,Department of Health and Human Services,Administration for Community Living,,,,,,,,,,,,,,
